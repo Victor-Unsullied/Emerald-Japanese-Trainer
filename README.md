@@ -50,6 +50,39 @@ Your **player name and custom Pokémon nicknames stay as entered**. Default spec
 
 The Dewford mystery above and these counters are part of the [added town content](guides/TOWNS.md). The build also includes [solo collection paths](guides/SOLO.md), [legendary encounters](guides/LEGENDARIES.md), and [Secret Base guests](guides/GUESTS.md).
 
+### Legendary encounters
+
+The added encounters require **Hall of Fame + National Dex**. Discover visible Pokémon in Hoenn, then choose whether to approach or battle them.
+
+| Articuno in Shoal Cave | Articuno encounter | Sleeping Jirachi |
+| --- | --- | --- |
+| <img src="docs/assets/legendary-articuno-field.png" width="240" alt="Added Articuno object in Shoal Cave's ice room with Japanese encounter dialogue"> | <img src="docs/assets/legendary-articuno-battle.png" width="240" alt="The added level-60 Articuno encounter begins in the native battle screen"> | <img src="docs/assets/legendary-jirachi-discovery.png" width="240" alt="Jirachi sleeping in Meteor Falls with a Japanese prompt asking whether to speak quietly"> |
+| Find Articuno in the original low-tide ice room. | Approaching the added object leads to a normal level-60 encounter. | Discover Jirachi in the deepest Meteor Falls chamber and decide whether to wake it. |
+
+The [legendary guide](guides/LEGENDARIES.md) covers all nine additions, prerequisites, and retry rules. Overworld icons reuse local Emerald graphics with approximate colors.
+
+### Secret Base guests
+
+Five original guests have distinct Japanese introductions and teams of three **level-55 Pokémon**. These two previews show their native base interiors and dialogue.
+
+| Sakuma, fossil hunter | Shizuku, rain researcher |
+| --- | --- |
+| <img src="docs/assets/secret-base-sakuma.png" width="320" alt="Sakuma introduces himself as a traveling fossil hunter inside his Secret Base"> | <img src="docs/assets/secret-base-shizuku.png" width="320" alt="Shizuku introduces herself and her interest in rain and Pokémon inside her Secret Base"> |
+| Preferred route: **114**. Team: Omastar, Kabutops, Aerodactyl. | Preferred route: **119**. Team: Politoed, Ludicolo, Kingdra. |
+
+**Known issue in v0.1.0-beta.1:** the Lilycove coordinator's introduction dialogue can crash. These screenshots use preinstalled guest records in isolated test scenes; they do not demonstrate a working coordinator introduction. Avoid that NPC pending a fix. See the [guest guide](guides/GUESTS.md).
+
+### Extra Trainer Hill courses
+
+After **Hall of Fame + National Dex**, the added lobby gentleman offers the original fallback plus two new courses. Each addition has **four floors and eight original trainers**, using the original Japanese floor layouts, level scaling, timer, and prizes.
+
+| Forest and Sea — もりと うみ | Fire and Stone — ほのおと いわ |
+| --- | --- |
+| <img src="docs/assets/trainer-hill-forest-sea.png" width="320" alt="Trainer Hill's added course menu with Forest and Sea highlighted"> | <img src="docs/assets/trainer-hill-fire-stone.png" width="320" alt="Trainer Hill's added course menu with Fire and Stone highlighted"> |
+| Choose the Forest and Sea alternative before starting a challenge. | Choose the Fire and Stone alternative for a different set of teams. |
+
+Both selections were accepted by the native menu and recorded as the corresponding course. A valid imported e-Reader course still takes priority. See [Trainer Hill access and rules](guides/OFFLINE.md#trainer-hill-course-selector).
+
 These gameplay captures come from mGBA running isolated test scenes for the release build, using initialized test data rather than a personal save. They show actual game output; they do not represent a full playthrough or a tested 48-hour wait.
 
 ## How to patch your Japanese Emerald ROM

@@ -1,6 +1,8 @@
 # Original Secret Base guests
 
-After entering the Hall of Fame, speak to the coordinator near Lilycove's ferry: map tile **(13,34)**, just west of the two original ferry attendants. The nearby evolution-item collector remains at (10,34). National Dex activation is not required for these introductions. Save normally afterward to keep the records.
+**Known issue in v0.1.0-beta.1:** a new mGBA capture reproduces a crash in the Lilycove coordinator's introduction dialogue. Avoid using that NPC pending a fix. The README's guest-room screenshots use preinstalled test records and do not establish that the coordinator works. The production ROM and published patch have not been changed by this documentation update.
+
+The intended introduction point after the Hall of Fame is the coordinator near Lilycove's ferry: map tile **(13,34)**, just west of the two original ferry attendants. The evolution-item collector is at the Slateport market. National Dex activation is not required for guest introductions. Save normally after successful introductions once the issue above is fixed.
 
 The coordinator introduces five original trainers as ordinary Emerald friend Secret Bases. Each has three level-55 Pokémon, its own Japanese introduction, and existing game furniture. They use the original entrance opening, owner appearance, registration PC, battle/save prompt, party creation and daily rematch rules.
 

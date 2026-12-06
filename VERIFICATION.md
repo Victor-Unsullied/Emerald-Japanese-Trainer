@@ -28,6 +28,8 @@ The report's mGBA evidence includes Birch's introduction, study navigation, offl
 
 ## Compatibility and test limits
 
+New screenshot capture on **December 6, 2026** reproduced a crash in the Secret Base coordinator's introduction dialogue in v0.1.0-beta.1. Its route-list message is written into a native 20-byte string variable with an incorrect 254-byte bound, overlapping the destination used by native message expansion. Avoid that coordinator pending a fix. Guest-room screenshots use preinstalled test records; they verify those introductions separately, not the coordinator. The 43 passing suites above are historical targeted results and did not catch this field-rendering failure.
+
 A full playthrough, Delta on iPhone, physical hardware, physical e-Reader communication, a real 48-hour order wait, and physical flash interruption have not been tested. A stable cartridge clock is needed for orders, Berry growth, and daily rematches. A forward clock jump is indistinguishable from elapsed time.
 
 Native save layout is retained; targeted save-block replay and normal save/Continue checks pass. Back up ordinary in-game saves. Old emulator save states are not a supported upgrade path. An older save may need a step or map re-entry for added actors.

@@ -18,7 +18,16 @@ All gameplay images below are unchanged mGBA captures for the same release build
 | `names-battle.png` | Existing battle-healthbox fixture frame 840; default English names in a live Japanese battle menu |
 | `gameplay-specialty-shop.png` | Slateport stock fixture frame 600; the recovered-shipment gate is seeded to show the added Ball counter |
 | `gameplay-master-ball-order.png` | Slateport order fixture frame 1080; dealer reports a 48-hour remaining wait after native payment |
+| `legendary-articuno-field.png` | Isolated postgame Articuno fixture frame 300; Japanese approach dialogue in Shoal Cave |
+| `legendary-articuno-battle.png` | The same fixture, frame 1500; native level-60 Articuno battle entered from its added field object |
+| `legendary-jirachi-discovery.png` | Isolated Jirachi fixture frame 600; original sleeping/wake-choice dialogue in Meteor Falls |
+| `secret-base-sakuma.png` | Guest-room fixture frame 360; Sakuma's Japanese introduction, with his record preinstalled through the native importer |
+| `secret-base-shizuku.png` | Guest-room fixture frame 360; Shizuku's Japanese introduction, with her record preinstalled through the native importer |
+| `trainer-hill-forest-sea.png` | Trainer Hill fixture frame 960; Forest and Sea highlighted, followed by a successful native selection with course value 1 |
+| `trainer-hill-fire-stone.png` | Trainer Hill fixture frame 1020; Fire and Stone highlighted, followed by a successful native selection with course value 2 |
 
 The new name fixtures only initialize player/party data and enter ordinary menus in a disposable ROM copy. They do not replace menu rendering or change the production ROM. These scenes do not establish a complete quest playthrough, a real 48-hour wait, or device compatibility.
+
+The postgame fixtures likewise initialize Hall of Fame/National Dex state and enter actual maps. Guest scenes initialize completed Secret Base tutorial state, the current-base selection, and one native friend record. The coordinator is deliberately excluded from those previews because a separate capture reproduced its route-list message crash; that limitation is recorded in the README, guest guide, and verification notes. No patched coordinator or other gameplay fix is represented in these images.
 
 The favicon is an original geometric emerald. Screenshots include game material belonging to its respective rights holders and are not a separately licensed asset pack.
