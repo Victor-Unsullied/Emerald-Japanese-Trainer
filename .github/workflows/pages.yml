@@ -1,8 +1,5 @@
-name: Publish GitHub Pages
+name: Optional GitHub Pages (manual)
 on:
-  push:
-    branches: [main]
-    paths: ['docs/**', 'release.json', 'tools/check_distribution.py', '.github/workflows/pages.yml']
   workflow_dispatch:
 permissions:
   contents: read

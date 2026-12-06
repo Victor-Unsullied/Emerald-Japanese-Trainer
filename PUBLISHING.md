@@ -1,6 +1,6 @@
 # Publishing and maintaining this distribution
 
-This repository contains the patch, player guides, artwork, and GitHub Pages site. The workflows below publish the site and beta release. No game ROM or disassembly should be committed.
+This repository contains the patch, player guides, artwork, supporting code, and optional website source. Public delivery uses the GitHub beta release and README patching tutorial. A separate GitHub Pages deployment is not required. No game ROM or disassembly should be committed.
 
 ## Validate and upload
 
@@ -17,11 +17,11 @@ git push -u origin main
 
 The development checkout must remain outside this repository. `.gitignore` excludes common cartridge/save/build formats, and the distribution checker permits only the intended web, guide, packaging, and patch files. Review the staged file list before pushing.
 
-## Activate GitHub Pages
+## Optional GitHub Pages
 
-In the repository's **Settings → Pages**, set the build source to **GitHub Actions**. The checked-in **Publish GitHub Pages** workflow deploys the `docs` directory. Run it manually after first activation if the initial push happened before Pages was enabled.
+If a separate site is requested later, set **Settings → Pages** to **GitHub Actions**, then run **Optional GitHub Pages (manual)** to deploy `docs`. It does not run automatically on a push.
 
-Expected site: [Emerald Japanese Trainer](https://victor-unsullied.github.io/Emerald-Japanese-Trainer/).
+The repository and README tutorial are sufficient for patch distribution without enabling Pages.
 
 ## Publish the patch release
 

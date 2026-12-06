@@ -8,19 +8,25 @@
 
 Learn Japanese while exploring Hoenn. This fan-made enhancement keeps the Japanese game text and adds contextual English help, vocabulary, grammar, and a solo path to all 386 species.
 
-**[Website and browser patcher](https://victor-unsullied.github.io/Emerald-Japanese-Trainer/)** · **[Download v0.1.0-beta.1](https://github.com/Victor-Unsullied/Emerald-Japanese-Trainer/releases/tag/v0.1.0-beta.1)** · **[All features](FEATURES.md)**
+**[Download v0.1.0-beta.1](https://github.com/Victor-Unsullied/Emerald-Japanese-Trainer/releases/tag/v0.1.0-beta.1)** · **[How to patch](#how-to-patch-your-japanese-emerald-rom)** · **[All features](FEATURES.md)**
 
 This repository distributes a **BPS patch**, player documentation, screenshots, and website/packaging tools. Supply your own clean Japanese Pokémon Emerald dump. Base ROMs, patched ROMs, the Pokémon disassembly, and extracted game assets are excluded. The development checkout remains separate.
 
-## Start playing
+## How to patch your Japanese Emerald ROM
 
-1. Use an unmodified **Japanese Emerald**, game code **BPEJ**, **16,777,216 bytes**.
-2. Check its SHA-1: `d7cf8f156ba9c455d164e1ea780a6bf1945465c2`.
-3. Open the [browser patcher](https://victor-unsullied.github.io/Emerald-Japanese-Trainer/#play). Your file is processed locally in your browser. Alternatively, download the `.bps` from the release and apply it with [Floating IPS](https://github.com/Sir-Walrus/Flips) or [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
-4. Open the resulting 32 MiB `.gba` in your emulator. Enable a working cartridge clock for timed features.
-5. Press **R** for study help. **A** reveals English, **Start** changes tabs, and **B** returns to the game.
+You need your own clean Japanese Emerald dump, the release's `.bps` file, and a BPS patcher. The patch cannot run as a game by itself.
 
-The English/USA ROM and previously patched ROMs are incompatible. Extract your own dump from its archive first. Keep checksum validation enabled.
+1. Prepare an unmodified **Japanese Emerald** `.gba`, game code **BPEJ**, **16,777,216 bytes (16 MiB)**. Extract it first if it is inside a ZIP. English/USA and previously patched ROMs are incompatible.
+2. Check the base SHA-1: **`d7cf8f156ba9c455d164e1ea780a6bf1945465c2`**. On Windows, run `Get-FileHash -Algorithm SHA1 -LiteralPath 'your-emerald.gba'` in PowerShell. You can also compare the SHA-1 displayed by Rom Patcher JS after selecting your ROM.
+3. Open the [beta release](https://github.com/Victor-Unsullied/Emerald-Japanese-Trainer/releases/tag/v0.1.0-beta.1) and download **`Emerald-Japanese-Trainer-v0.1.0-beta.1.bps`**. The optional release ZIP also contains this patch and the guides. GitHub's automatic source archives are the repository files, not a playable ROM.
+4. Open [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). Under **ROM file**, select your clean Japanese `.gba`. Under **Patch file**, select the downloaded `.bps`.
+5. Leave checksum validation enabled and choose **Apply patch**. Save the generated `.gba` separately from your clean dump. If the patcher reports a mismatch, recheck the base edition, size, and SHA-1; do not bypass the error.
+6. The patched output must be **33,554,432 bytes (32 MiB)**, SHA-1 **`021d790c3a79742521e31def2f86f28aa6125c0e`**, SHA-256 **`265c5c862a4fb9c7a7a93a743abd75ca1cf7784eb22714c262f1344705ed1aee`**.
+7. Open that generated `.gba` in a GBA emulator. Enable a working cartridge clock for timed features. Press **R** for study help, **A** to reveal English, **Start** to change tabs, and **B** to return to the game.
+
+For an offline alternative, use [Floating IPS](https://github.com/Sir-Walrus/Flips): choose **Apply Patch**, select the `.bps`, select your clean Japanese `.gba`, and choose a new output filename. The same base and output checksums apply.
+
+Back up ordinary in-game saves before updating. This repository does not supply a base ROM or a pre-patched ROM.
 
 ## What is included
 
