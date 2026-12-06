@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn Japanese in Hoenn with contextual English notes, vocabulary and grammar. Explore Emerald Japanese Trainer, its player guides, and a local BPS patcher.">
+  <meta name="theme-color" content="#0b241f">
+  <title>Emerald Japanese Trainer — Japanese, one adventure at a time</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="patcher.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header wrap">
+  <a class="brand" href="./" aria-label="Emerald Japanese Trainer home"><span class="gem" aria-hidden="true">E</span><span>EMERALD<br><small>JAPANESE TRAINER</small></span></a>
+  <nav aria-label="Main navigation"><a href="#study">Study</a><a href="#explore">Explore</a><a href="#guides">Guides</a><a class="nav-play" href="#play">Get the patch</a></nav>
+</header>
+<main id="main">
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <p class="eyebrow">A JAPANESE EMERALD ENHANCEMENT</p>
+      <h1>Your next adventure.<br><em>In Japanese.</em></h1>
+      <p class="intro">Keep the Japanese. Understand the story. Explore Hoenn with English notes, vocabulary, and grammar just one button away.</p>
+      <div class="actions"><a class="button primary" href="#play">Start your adventure</a><a class="button secondary" href="#study">See how study works</a></div>
+      <p class="release-label">v0.1.0-beta.1 <span>·</span> GBA <span>·</span> Patch only <span>·</span> Free fan project</p>
+    </div>
+    <div class="hero-device">
+      <div class="screen-top"><span>日本語を、冒険しよう。</span><span class="r-hint">PRESS <kbd>R</kbd></span></div>
+      <img src="assets/study-notes.png" width="960" height="640" alt="Study Notes showing Japanese Pokémon Center dialogue, its English translation, and a phrase explanation">
+      <div class="screen-bottom"><span>THE STORY STAYS JAPANESE.</span><span>HELP IS ALWAYS CLOSE.</span></div>
+    </div>
+  </section>
+  <div class="stat-band"><div class="wrap stats"><div><strong>386</strong><span>Pokédex entries with English help</span></div><div><strong>12,950</strong><span>audited fixed dialogue contexts</span></div><div><strong>3 tabs</strong><span>Notes · Words · Grammar</span></div><div><strong>One button</strong><span>R opens contextual study help</span></div></div></div>
+
+  <section class="section wrap study-section" id="study">
+    <div class="section-heading"><p class="eyebrow">READ. NOTICE. UNDERSTAND.</p><h2>A little help.<br>A lot to discover.</h2><p>Learn from the sentence in front of you. Open help in dialogue, phone calls, the Pokédex, and supported offline battle screens.</p></div>
+    <div class="study-layout">
+      <div class="study-demo">
+        <div class="tabs" role="tablist" aria-label="Study screen preview">
+          <button id="tab-notes" role="tab" aria-controls="panel-notes" aria-selected="true" tabindex="0">Notes</button>
+          <button id="tab-words" role="tab" aria-controls="panel-words" aria-selected="false" tabindex="-1">Words</button>
+          <button id="tab-grammar" role="tab" aria-controls="panel-grammar" aria-selected="false" tabindex="-1">Grammar</button>
+        </div>
+        <div id="panel-notes" role="tabpanel" aria-labelledby="tab-notes"><img src="assets/study-notes.png" width="960" height="640" loading="lazy" alt="Notes tab: an English translation and the meaning of おつかれさまです"><p>Reveal English when you need it. Explore readings, rōmaji, selected phrases, and examples you have already seen.</p></div>
+        <div id="panel-words" role="tabpanel" aria-labelledby="tab-words" hidden><img src="assets/study-words.png" width="960" height="640" loading="lazy" alt="Words tab breaking Birch's welcome into Japanese words, readings, and meanings"><p>Look at the sentence word by word. Dictionary suggestions are marked with ~; unresolved meanings are labeled.</p></div>
+        <div id="panel-grammar" role="tabpanel" aria-labelledby="tab-grammar" hidden><img src="assets/study-grammar.png" width="240" height="160" loading="lazy" alt="Grammar tab explaining とびだしてきた as motion toward the speaker and past tense"><p>See how endings change the meaning. Grammar notes cover 7,059 of 19,173 indexed sentence blocks.</p></div>
+      </div>
+      <div class="study-copy"><h3>The original sentence comes first.</h3><p>Dialogue and moves stay Japanese. English species and supported place names help you stay oriented. Your custom nicknames stay yours.</p><p>Press <kbd>R</kbd> to pause, <kbd>A</kbd> for English, and <kbd>Start</kbd> to switch tabs. Close with <kbd>B</kbd> and return to the same moment.</p><div class="note"><strong>Clear about its limits.</strong><p>Full help covers the audited fixed dialogue inventories, all 386 Pokédex entries, 26 moves, and 68 battle contexts. Generated Easy Chat and general menus are not comprehensively translated. Some words and grammar remain uncovered.</p></div><a class="text-link" href="guides/study.html">Read the study guide</a></div>
+    </div>
+  </section>
+
+  <section class="explore-section" id="explore"><div class="wrap section">
+    <div class="explore-heading"><div><p class="eyebrow">THERE IS MORE TO HOENN</p><h2>Stay for the adventure.</h2></div><p>Follow familiar routes, find new stories, and build your collection at your own pace.</p></div>
+    <div class="feature-grid">
+      <article><span class="feature-symbol" aria-hidden="true">386</span><h3>A solo collection</h3><p>108 postgame wild roots, all nine starters, and twelve trade-evolution alternatives. The acquisition graph reaches every Gen III species.</p><a href="guides/solo.html">Browse all 386 paths</a></article>
+      <article><span class="feature-symbol" aria-hidden="true">発見</span><h3>Legends to seek out</h3><p>Nine new visible encounters, a forest shrine, a sleeping Jirachi, and a beast investigation. Four tickets open the original island events.</p><a href="guides/legendaries.html">Follow the legendary clues</a></article>
+      <article><span class="feature-symbol" aria-hidden="true">町</span><h3>New reasons to return</h3><p>Investigate Dewford's missing marker and Slateport's swapped shipment. Find town rewards, specialty shops, and timed Master Ball orders.</p><a href="guides/towns.html">Explore the town guide</a></article>
+      <article><span class="feature-symbol" aria-hidden="true">友</span><h3>A few new rivals</h3><p>Meet five original Secret Base guests. Try two new four-floor Trainer Hill courses and choose among nine Altering Cave configurations.</p><a href="guides/guests.html">Meet the Secret Base guests</a></article>
+    </div>
+    <p class="explore-footnote">Most new collection content unlocks after the Hall of Fame and National Dex. Town additions begin after the Hall of Fame. <a href="features.html">See every feature and its limits</a>.</p>
+  </div></section>
+
+  <section class="section wrap play-section" id="play">
+    <div class="section-heading"><p class="eyebrow">BRING YOUR OWN JAPANESE EMERALD</p><h2>Your adventure starts here.</h2><p>The download is a BPS patch. Apply it to your own clean Japanese game dump, then open the result in your emulator.</p></div>
+    <div class="play-layout">
+      <div class="patch-card"><div class="card-top"><h3>Patch in your browser</h3><span class="pill">LOCAL PROCESSING</span></div><p>Your ROM stays on your device. This page does not upload or store your file. No account is needed.</p>
+        <label class="file-label" for="base-rom">Choose your Japanese Emerald dump</label><input id="base-rom" type="file" accept=".gba,application/octet-stream">
+        <button id="patch-button" class="button primary" type="button" disabled>Verify and apply patch</button>
+        <p id="patch-status" role="status" aria-live="polite">Choose an uncompressed .gba file to begin.</p>
+        <a id="patched-download" class="button secondary" hidden>Save patched ROM</a>
+        <noscript><p>JavaScript is required for local patching. Download the BPS below and use a standalone patcher.</p></noscript>
+      </div>
+      <div class="base-details"><h3>The exact base matters.</h3><dl><div><dt>Edition</dt><dd>Pokémon Emerald · Japanese</dd></div><div><dt>Game code</dt><dd>BPEJ</dd></div><div><dt>Size</dt><dd>16,777,216 bytes · 16 MiB</dd></div><div><dt>SHA-1</dt><dd class="hash">d7cf8f156ba9c455d164e1ea780a6bf1945465c2</dd></div></dl><p>English/USA and already patched versions will not work. Keep checksum checks enabled.</p><div class="download-links"><a href="downloads/Emerald-Japanese-Trainer-v0.1.0-beta.1.bps" download>Download the BPS patch</a><a href="https://github.com/Victor-Unsullied/Emerald-Japanese-Trainer/releases/tag/v0.1.0-beta.1">Release bundle and checksums</a></div><p class="small">Alternative patchers: <a href="https://github.com/Sir-Walrus/Flips">Floating IPS</a> or <a href="https://www.marcrobledo.com/RomPatcher.js/">Rom Patcher JS</a>. Output is 32 MiB.</p></div>
+    </div>
+  </section>
+
+  <section class="section wrap guide-section" id="guides"><div class="section-heading"><p class="eyebrow">A GUIDE FOR THE JOURNEY</p><h2>Find your next step.</h2></div><div class="guide-list"><a href="guides/study.html"><strong>Study controls & coverage</strong><span>How to use Notes, Words, and Grammar</span></a><a href="guides/solo.html"><strong>All 386 acquisition paths</strong><span>Locations, evolution, breeding, and events</span></a><a href="guides/offline.html"><strong>Offline progression</strong><span>Trade evolutions, island tickets, Trainer Hill, Altering Cave</span></a><a href="guides/legendaries.html"><strong>Legendary encounters</strong><span>Clues, access gates, and retry rules</span></a><a href="guides/towns.html"><strong>Towns, mysteries & shops</strong><span>Quests, rewards, counters, and the cartridge clock</span></a><a href="guides/guests.html"><strong>Secret Base guests</strong><span>Five trainers, their teams, and where to meet them</span></a><a href="guides/encounters.html"><strong>Restored encounters</strong><span>Ruby/Sapphire species, locations, and rates</span></a></div></section>
+
+  <section class="wrap release-note"><h2>A public beta, with the evidence attached.</h2><p>The exact build passed 43 recorded targeted suites, including mGBA study, battle, Pokédex, and save/Continue checks. The release patch reproduces that build byte for byte.</p><p>A full playthrough, Delta on iPhone, physical hardware, and a real 48-hour RTC wait remain untested. Use ordinary in-game saves and back them up before updating; old emulator save states are not a supported migration method.</p><a href="verification.html">Verification and known limits</a></section>
+</main>
+<footer class="wrap site-footer"><div><strong>Emerald Japanese Trainer</strong><p>An unofficial, free fan project. No base or patched ROM is hosted here.</p></div><div><a href="credits.html">Credits & licensing</a><a href="https://github.com/Victor-Unsullied/Emerald-Japanese-Trainer">GitHub repository</a><a href="https://github.com/Victor-Unsullied/Emerald-Japanese-Trainer/issues">Report an issue</a></div><p class="legal">Pokémon content and marks belong to their respective owners. Unaffiliated with Nintendo, Game Freak, Creatures, and The Pokémon Company. Dictionary data: © James William Breen / EDRDG, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p></footer>
+</body>
+</html>

@@ -1,0 +1,25 @@
+name: Publish patch release
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate patch-only payload
+        run: python3 tools/check_distribution.py
+      - name: Package patch and player guides
+        run: python3 tools/package_release.py
+      - name: Publish version from manifest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(python3 -c "import json; print(json.load(open('release.json'))['version'])")
+          patch=$(python3 -c "import json; print(json.load(open('release.json'))['patch']['path'])")
+          gh release create "$version" "$patch" release-bundle/*.zip release-bundle/BUNDLE-SHA256.txt SHA256SUMS.txt release.json \
+            --target "$GITHUB_SHA" --prerelease \
+            --title "Emerald Japanese Trainer $version" --notes-file RELEASE_NOTES.md

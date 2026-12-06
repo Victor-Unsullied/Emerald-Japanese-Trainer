@@ -1,0 +1,3899 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Postgame encounters and solo completion — Emerald Japanese Trainer</title><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../style.css"><script src="../site.js" defer></script></head>
+<body><a class="skip" href="#main">Skip to content</a><main class="wrap doc-main" id="main"><nav class="doc-nav" aria-label="Guide navigation"><a href="../index.html">Home</a><a href="../index.html#guides">All guides</a><a href="../index.html#play">Get the patch</a></nav>
+<h1>Postgame encounters and solo completion</h1>
+<p>New encounters unlock only after <strong>Hall of Fame completion and enabling the National Pokedex</strong>. Unlocking the full dex is enough; completing its caught count is not required. Original Emerald encounters and the permanent Ruby/Sapphire additions remain available in their original areas.</p>
+<p>The postgame expansion adds <strong>108 repeatable wild family/stage roots</strong>. It does not put every evolved form or legendary in the grass. The completion graph currently has <strong>386/386 species</strong> with a solo acquisition path. Catch useful base Pokemon, then use the native evolution and breeding systems to fill their families.</p>
+<h2>Reference policy</h2>
+<p>Kanto stages follow <strong>original FireRed</strong>, with normal-wild LeafGreen exclusives included. Johto stages follow <strong>original Game Boy Silver</strong>, with normal-wild Gold exclusives included. Crystal and SoulSilver do not decide which stages get new wild slots. The original Emerald and restored Ruby/Sapphire tables are preserved even when a species differs from that reference policy.</p>
+<p>Naturally wild intermediate/evolved stages remain eligible: for example Pidgeotto, Haunter, Dragonair, Furret, Noctowl, Ledian, Flaaffy, Lanturn, Skiploom, Quagsire, and Donphan. Redundant evolution-only forms such as Charizard, Alakazam, Crobat, Ampharos, Pupitar, and Tyranitar are obtained through their families. Necessary gift/trade/fossil family roots are supplied where the Hoenn game otherwise has no solo entry point. All nine starter bases are independently catchable; their higher stages use normal evolution.</p>
+<p>Each placement was reviewed against the Pokemon's dex ecology and original habitat/acquisition evidence. <code>data/reference_wild_stages.json</code> records the exact FireRed/Silver stage classification; the three habitat manifests retain all 260 researched ecology records and their alternatives.</p>
+<h2>Legendary encounters</h2>
+<p>Custom random grass/Surf slots are not used for legendary or mythical Pokemon. New visible objects provide Articuno, Zapdos, Moltres, Mewtwo, Raikou, Entei, Suicune, Celebi, and Jirachi. Their encounter scripts, progression requirements, and caught flags are recorded in the legendary event manifest. Jirachi has no random-wild slot.</p>
+<p>The Japanese attendant in <strong>Mauville Pokemon Center 1F</strong> grants the Old Sea Map, AuroraTicket, MysticTicket, and Eon Ticket after both unlock conditions. Use the original Lilycove ferry and island events: Mew at Faraway Island, Deoxys at Birth Island, and Lugia/Ho-Oh at Navel Rock. The native Lati TV choice plus Southern Island counterpart supplies both Latias and Latios. The Regis, Rayquaza, Groudon, and Kyogre retain their original encounters. Native one-off caught and distribution state is preserved.</p>
+<h2>Offline evolution and breeding</h2>
+<p>Kadabra, Machoke, Graveler, and Haunter evolve by leveling up at level 37 or above. The other former trade evolutions work by leveling up while holding their usual item: King's Rock, Metal Coat, Dragon Scale, Up-Grade, Deep Sea Tooth, or Deep Sea Scale. The Japanese collector in <strong>Slateport City</strong> sells all six items repeatedly for <strong>2000 each</strong> after Hall of Fame and National Dex. A held item is consumed only when the corresponding evolution succeeds; looking up a target or canceling the scene does not consume it.</p>
+<p>Ditto remains available in Desert Underpass. Breed catchable adults with Ditto to produce baby/base stages, then evolve additional offspring for branching families. Nidorina and Nidoqueen cannot breed; the Nidoran female root is retained. Sea Incense from Mt. Pyre 4F is needed for Azurill, and Lax Incense from Mt. Pyre 5F for Wynaut. These incense items are reusable.</p>
+<p>Both Hoenn fossils can be obtained in one save: Desert Underpass supplies the fossil opposite the first choice. The collector supplies both Scanner-reward evolution branches. Evolution stones are renewable through native wild held items and Route 124 shard trades. Feebas retains its six Route 119 fishing spots and evolves after sufficient Beauty; native Pamtre berries can be grown and blended into Dry Pokeblocks. For Shedinja, evolve Nincada with a spare party slot and an ordinary Poke Ball.</p>
+<p>The proof does not count every alternative of a one-time starter or gift choice as independently available. It uses repeatable catches and legal breeding to reproduce consumable branching families. It assumes successful captures and preservation of finite gifts and legendary Pokemon; it does not reset a previously failed or released one-off encounter.</p>
+<h2>Acquisition guide</h2>
+<p>The full table combines the original 260-entry expansion guide with 126 native Hoenn paths from the same completion proof. National Dex numbers follow the <a href="https://github.com/pret/pokeemerald/blob/master/include/constants/pokedex.h">PRET National Dex reference</a>, matched by species name rather than internal ROM index. Native encounter rows retain original levels/rates; the first listed locations are examples, not exhaustive habitat lists.</p>
+<p>“New wild” rows depend on both unlock conditions. “Retained wild” rows show one existing location; their other original locations remain. Evolution, breeding, gift, and visible/ticket event rows are completion paths rather than extra random spawns. Chances apply to the named method and fishing rod.</p>
+<label for="species-search">Find a species, location, or method</label><input id="species-search" class="table-search" type="search" placeholder="Try Jirachi, Route104, or Breed"><p id="search-count" class="search-count" role="status" aria-live="polite">386 of 386 species shown</p><table id="acquisition-table">
+<thead>
+<tr>
+<th>Dex</th>
+<th>Species</th>
+<th>Path</th>
+<th>Location or requirement</th>
+<th>Level</th>
+<th>Chance</th>
+<th>Dex ecology</th>
+<th>Original-stage reference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>001</td>
+<td>BULBASAUR</td>
+<td>New wild</td>
+<td>Route104 — Grass/cave</td>
+<td>18-22</td>
+<td>5%</td>
+<td>Sun-basking seed growth favors sunny woodland clearings.</td>
+<td>FireRed: One chosen starter is given in Professor Oak's Lab, not caught in ordinary encounters.</td>
+</tr>
+<tr>
+<td>002</td>
+<td>IVYSAUR</td>
+<td>Evolve</td>
+<td>BULBASAUR: Native evolution from BULBASAUR, method 4, parameter 16.</td>
+<td>-</td>
+<td>-</td>
+<td>Its developing flower needs sunlight and sturdy ground.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of BULBASAUR.</td>
+</tr>
+<tr>
+<td>003</td>
+<td>VENUSAUR</td>
+<td>Evolve</td>
+<td>IVYSAUR: Native evolution from IVYSAUR, method 4, parameter 32.</td>
+<td>-</td>
+<td>-</td>
+<td>A healthy flower benefits from rich soil and sunshine.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of IVYSAUR.</td>
+</tr>
+<tr>
+<td>004</td>
+<td>CHARMANDER</td>
+<td>New wild</td>
+<td>Route112 — Grass/cave</td>
+<td>18-22</td>
+<td>4%</td>
+<td>Its living tail flame suits sheltered warm mountain foothills.</td>
+<td>FireRed: One chosen starter is given in Professor Oak's Lab, not caught in ordinary encounters.</td>
+</tr>
+<tr>
+<td>005</td>
+<td>CHARMELEON</td>
+<td>Evolve</td>
+<td>CHARMANDER: Native evolution from CHARMANDER, method 4, parameter 16.</td>
+<td>-</td>
+<td>-</td>
+<td>Its combative temperament suits rugged volcanic slopes.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of CHARMANDER.</td>
+</tr>
+<tr>
+<td>006</td>
+<td>CHARIZARD</td>
+<td>Evolve</td>
+<td>CHARMELEON: Native evolution from CHARMELEON, method 4, parameter 36.</td>
+<td>-</td>
+<td>-</td>
+<td>A wide-ranging flier seeking strong rivals suits high volcanic terrain.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of CHARMELEON.</td>
+</tr>
+<tr>
+<td>007</td>
+<td>SQUIRTLE</td>
+<td>New wild</td>
+<td>Petalburg City — Surf</td>
+<td>18-22</td>
+<td>5%</td>
+<td>Its streamlined shell supports swimming in sheltered fresh water.</td>
+<td>FireRed: One chosen starter is given in Professor Oak's Lab, not caught in ordinary encounters.</td>
+</tr>
+<tr>
+<td>008</td>
+<td>WARTORTLE</td>
+<td>Evolve</td>
+<td>SQUIRTLE: Native evolution from SQUIRTLE, method 4, parameter 16.</td>
+<td>-</td>
+<td>-</td>
+<td>A durable swimming turtle fits secluded river pools.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of SQUIRTLE.</td>
+</tr>
+<tr>
+<td>009</td>
+<td>BLASTOISE</td>
+<td>Evolve</td>
+<td>WARTORTLE: Native evolution from WARTORTLE, method 4, parameter 36.</td>
+<td>-</td>
+<td>-</td>
+<td>Its powerful water jets fit large waterways with room to swim.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of WARTORTLE.</td>
+</tr>
+<tr>
+<td>010</td>
+<td>CATERPIE</td>
+<td>New wild</td>
+<td>Petalburg Woods — Grass/cave</td>
+<td>15-18</td>
+<td>1%</td>
+<td>Leaf-eating larvae need dense foliage.</td>
+<td>FireRed: normal wild: Route2, Route24</td>
+</tr>
+<tr>
+<td>011</td>
+<td>METAPODmol</td>
+<td>New wild</td>
+<td>Petalburg Woods — Grass/cave</td>
+<td>16-20</td>
+<td>10%</td>
+<td>An immobile cocoon needs protected vegetation.</td>
+<td>FireRed: normal wild: Route24, Route25</td>
+</tr>
+<tr>
+<td>012</td>
+<td>BUTTERFREE</td>
+<td>Evolve</td>
+<td>METAPOD: Native evolution from METAPOD, method 4, parameter 10.</td>
+<td>-</td>
+<td>-</td>
+<td>A flower-foraging butterfly favors flowering meadows near woods.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of METAPOD.</td>
+</tr>
+<tr>
+<td>013</td>
+<td>WEEDLE</td>
+<td>New wild</td>
+<td>Route104 — Grass/cave</td>
+<td>15-18</td>
+<td>1%</td>
+<td>A selective leaf feeder fits leafy forest undergrowth.</td>
+<td>FireRed: normal wild: Route2, Route24</td>
+</tr>
+<tr>
+<td>014</td>
+<td>KAKUNA</td>
+<td>New wild</td>
+<td>Route104 — Grass/cave</td>
+<td>16-20</td>
+<td>1%</td>
+<td>Its tree-clinging cocoon needs wooded cover.</td>
+<td>FireRed: normal wild: Route24, Route25</td>
+</tr>
+<tr>
+<td>015</td>
+<td>BEEDRILL</td>
+<td>Evolve</td>
+<td>KAKUNA: Native evolution from KAKUNA, method 4, parameter 10.</td>
+<td>-</td>
+<td>-</td>
+<td>Territorial swarms favor undisturbed woodland nesting sites.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of KAKUNA.</td>
+</tr>
+<tr>
+<td>016</td>
+<td>PIDGEY</td>
+<td>New wild</td>
+<td>Route101 — Grass/cave</td>
+<td>18-22</td>
+<td>4%</td>
+<td>A nest-returning bird fits ordinary wooded routes.</td>
+<td>FireRed: normal wild: Five Island Meadow, Route1</td>
+</tr>
+<tr>
+<td>017</td>
+<td>PIDGEOTTO</td>
+<td>New wild</td>
+<td>Route118 — Grass/cave</td>
+<td>28-32</td>
+<td>4%</td>
+<td>Territorial aerial patrols suit broad wooded meadows.</td>
+<td>FireRed: normal wild: Five Island Meadow, Route13</td>
+</tr>
+<tr>
+<td>018</td>
+<td>PIDGEOT</td>
+<td>Evolve</td>
+<td>PIDGEOTTO: Native evolution from PIDGEOTTO, method 4, parameter 36.</td>
+<td>-</td>
+<td>-</td>
+<td>A large crested bird fits mature woodland edges and open flying space.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of PIDGEOTTO.</td>
+</tr>
+<tr>
+<td>019</td>
+<td>RATTATA</td>
+<td>New wild</td>
+<td>Route101 — Grass/cave</td>
+<td>18-22</td>
+<td>5%</td>
+<td>An adaptable, vigilant nest-builder can use paths near settlements.</td>
+<td>FireRed: normal wild: Pokemon Mansion 1F, Pokemon Mansion 2F</td>
+</tr>
+<tr>
+<td>020</td>
+<td>RATICATE</td>
+<td>New wild</td>
+<td>Rusturf Tunnel — Grass/cave</td>
+<td>28-32</td>
+<td>5%</td>
+<td>Gnawing rocks, logs, and walls fits tunnels and settled route edges.</td>
+<td>FireRed: normal wild: Pokemon Mansion 1F, Pokemon Mansion 2F</td>
+</tr>
+<tr>
+<td>021</td>
+<td>SPEAROW</td>
+<td>New wild</td>
+<td>Route116 — Grass/cave</td>
+<td>18-22</td>
+<td>4%</td>
+<td>A loud flock-warning bird fits open, exposed grassland.</td>
+<td>FireRed: normal wild: Mt Ember Exterior, One Island Kindle Road</td>
+</tr>
+<tr>
+<td>022</td>
+<td>FEAROW</td>
+<td>New wild</td>
+<td>Route115 — Grass/cave</td>
+<td>34-38</td>
+<td>4%</td>
+<td>Its long beak takes ground and waterside prey.</td>
+<td>FireRed: normal wild: Mt Ember Exterior, One Island Kindle Road</td>
+</tr>
+<tr>
+<td>023</td>
+<td>EKANS</td>
+<td>New wild</td>
+<td>Route116 — Grass/cave</td>
+<td>20-24</td>
+<td>5%</td>
+<td>A coiled ambush hunter fits sheltered grass and scrub.</td>
+<td>FireRed: normal wild: Route10, Route11</td>
+</tr>
+<tr>
+<td>024</td>
+<td>ARBOK</td>
+<td>New wild</td>
+<td>Route119 — Grass/cave</td>
+<td>34-38</td>
+<td>5%</td>
+<td>A powerful constrictor fits dense tall grass around prey.</td>
+<td>FireRed: normal wild: Route23, Victory Road 1F</td>
+</tr>
+<tr>
+<td>025</td>
+<td>PIKACHU</td>
+<td>Retained wild</td>
+<td>Safari Zone South — Grass/cave</td>
+<td>25</td>
+<td>4%</td>
+<td>A small forest rodent stores electrical energy.</td>
+<td>FireRed: normal wild: Power Plant, Viridian Forest</td>
+</tr>
+<tr>
+<td>026</td>
+<td>RAICHU</td>
+<td>Evolve</td>
+<td>PIKACHU: Native evolution from PIKACHU, method 7, parameter 96.</td>
+<td>-</td>
+<td>-</td>
+<td>An electricity-discharging rodent fits an abandoned electrical facility.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of PIKACHU.</td>
+</tr>
+<tr>
+<td>027</td>
+<td>SANDSHREW</td>
+<td>Retained wild</td>
+<td>Route111 — Grass/cave</td>
+<td>20</td>
+<td>20%</td>
+<td>Its tough hide and burrowing habit suit dry desert soil.</td>
+<td>FireRed: Absent from FireRed normal encounters, but naturally wild in original LeafGreen. Normal-wild LeafGreen exception.</td>
+</tr>
+<tr>
+<td>028</td>
+<td>SANDSLASH</td>
+<td>New wild</td>
+<td>Desert Underpass — Grass/cave</td>
+<td>36-40</td>
+<td>5%</td>
+<td>Curling to resist daytime heat suits rocky, arid terrain.</td>
+<td>FireRed: Absent from FireRed normal encounters, but naturally wild in original LeafGreen. Normal-wild LeafGreen exception.</td>
+</tr>
+<tr>
+<td>029</td>
+<td>NIDORAN♀</td>
+<td>New wild</td>
+<td>Safari Zone South — Grass/cave</td>
+<td>18-22</td>
+<td>4%</td>
+<td>A small defensive herbivore fits protected grassy reserves.</td>
+<td>FireRed: normal wild: Route3, Safari Zone East</td>
+</tr>
+<tr>
+<td>030</td>
+<td>NIDORINA</td>
+<td>New wild</td>
+<td>Safari Zone Southwest — Grass/cave</td>
+<td>28-32</td>
+<td>1%</td>
+<td>Its close family groups suit quiet reserve grasslands.</td>
+<td>FireRed: normal wild: Safari Zone Center, Safari Zone North</td>
+</tr>
+<tr>
+<td>031</td>
+<td>NIDOQUEEN</td>
+<td>Evolve</td>
+<td>NIDORINA: Native evolution from NIDORINA, method 7, parameter 94.</td>
+<td>-</td>
+<td>-</td>
+<td>A protective parent fits secluded grassy breeding territories.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of NIDORINA.</td>
+</tr>
+<tr>
+<td>032</td>
+<td>NIDORAN♂</td>
+<td>New wild</td>
+<td>Safari Zone South — Grass/cave</td>
+<td>18-22</td>
+<td>1%</td>
+<td>Sensitive, directional ears suit alert grassland foraging.</td>
+<td>FireRed: normal wild: Route3, Safari Zone Center</td>
+</tr>
+<tr>
+<td>033</td>
+<td>NIDORINO</td>
+<td>New wild</td>
+<td>Safari Zone Southwest — Grass/cave</td>
+<td>28-32</td>
+<td>1%</td>
+<td>Its territorial horn displays suit reserve scrub and tall grass.</td>
+<td>FireRed: normal wild: Safari Zone Center, Safari Zone East</td>
+</tr>
+<tr>
+<td>034</td>
+<td>NIDOKING</td>
+<td>Evolve</td>
+<td>NIDORINO: Native evolution from NIDORINO, method 7, parameter 94.</td>
+<td>-</td>
+<td>-</td>
+<td>Its huge tail and territorial strength suit remote rugged grassland.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of NIDORINO.</td>
+</tr>
+<tr>
+<td>035</td>
+<td>CLEFAIRY</td>
+<td>New wild</td>
+<td>Meteor Falls 1F 1R — Grass/cave</td>
+<td>24-28</td>
+<td>4%</td>
+<td>It rests in quiet mountains after moonlit activity.</td>
+<td>FireRed: normal wild: Mt Moon 1F, Mt Moon B2F</td>
+</tr>
+<tr>
+<td>036</td>
+<td>CLEFABLE</td>
+<td>Evolve</td>
+<td>CLEFAIRY: Native evolution from CLEFAIRY, method 7, parameter 94.</td>
+<td>-</td>
+<td>-</td>
+<td>Its quiet moonlit lake walks suggest secluded cavern pools nearby.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of CLEFAIRY.</td>
+</tr>
+<tr>
+<td>037</td>
+<td>VULPIX</td>
+<td>Retained wild</td>
+<td>Mt. Pyre Exterior — Grass/cave</td>
+<td>29</td>
+<td>10%</td>
+<td>A fire-controlling fox fits quiet warm mountain grassland.</td>
+<td>FireRed: Absent from FireRed normal encounters, but naturally wild in original LeafGreen. Normal-wild LeafGreen exception.</td>
+</tr>
+<tr>
+<td>038</td>
+<td>NINETALES</td>
+<td>Evolve</td>
+<td>VULPIX: Native evolution from VULPIX, method 7, parameter 95.</td>
+<td>-</td>
+<td>-</td>
+<td>Its supernatural longevity fits an old, secluded sacred mountain.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of VULPIX.</td>
+</tr>
+<tr>
+<td>039</td>
+<td>JIGGLYPUFF</td>
+<td>Retained wild</td>
+<td>Route115 — Grass/cave</td>
+<td>24</td>
+<td>5%</td>
+<td>A singer that induces sleep fits quiet meadows near towns.</td>
+<td>FireRed: normal wild: Route3</td>
+</tr>
+<tr>
+<td>040</td>
+<td>WIGGLYTUFF</td>
+<td>Evolve</td>
+<td>JIGGLYPUFF: Native evolution from JIGGLYPUFF, method 7, parameter 94.</td>
+<td>-</td>
+<td>-</td>
+<td>A soft-furred meadow dweller suits sheltered grass beside woodland.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of JIGGLYPUFF.</td>
+</tr>
+<tr>
+<td>041</td>
+<td>ZUBAT</td>
+<td>Retained wild</td>
+<td>Granite Cave B1F — Grass/cave</td>
+<td>9</td>
+<td>20%</td>
+<td>Ultrasonic navigation is adapted to lightless caverns.</td>
+<td>FireRed: normal wild: Five Island Lost Cave Room1, Five Island Lost Cave Room10</td>
+</tr>
+<tr>
+<td>042</td>
+<td>GOLBAT</td>
+<td>Retained wild</td>
+<td>Meteor Falls B1F 1R — Grass/cave</td>
+<td>33</td>
+<td>20%</td>
+<td>A nocturnal ambush bat fits deep cavern passages.</td>
+<td>FireRed: normal wild: Cerulean Cave 1F, Cerulean Cave 2F</td>
+</tr>
+<tr>
+<td>043</td>
+<td>ODDISH</td>
+<td>Retained wild</td>
+<td>Route117 — Grass/cave</td>
+<td>13</td>
+<td>10%</td>
+<td>Moonlight growth and daytime burial fit moist shaded vegetation.</td>
+<td>FireRed: normal wild: Route12, Route13</td>
+</tr>
+<tr>
+<td>044</td>
+<td>GLOOM</td>
+<td>Retained wild</td>
+<td>Safari Zone Northwest — Grass/cave</td>
+<td>29</td>
+<td>10%</td>
+<td>Its strong-smelling nectar fits dense, humid plant growth.</td>
+<td>FireRed: normal wild: Route12, Route13</td>
+</tr>
+<tr>
+<td>045</td>
+<td>VILEPLUME</td>
+<td>Evolve</td>
+<td>GLOOM: Native evolution from GLOOM, method 7, parameter 98.</td>
+<td>-</td>
+<td>-</td>
+<td>Its large pollen clouds suit a mature, flower-rich forest edge.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of GLOOM.</td>
+</tr>
+<tr>
+<td>046</td>
+<td>PARAS</td>
+<td>New wild</td>
+<td>Rusturf Tunnel — Grass/cave</td>
+<td>22-26</td>
+<td>5%</td>
+<td>Parasitic mushrooms favor damp woodland and shaded cave entrances.</td>
+<td>FireRed: normal wild: Mt Moon 1F, Mt Moon B1F</td>
+</tr>
+<tr>
+<td>047</td>
+<td>PARASECT</td>
+<td>New wild</td>
+<td>Petalburg Woods — Grass/cave</td>
+<td>34-38</td>
+<td>5%</td>
+<td>It feeds around large tree roots and moves between trees.</td>
+<td>FireRed: normal wild: Cerulean Cave 1F, Cerulean Cave 2F</td>
+</tr>
+<tr>
+<td>048</td>
+<td>VENONAT</td>
+<td>New wild</td>
+<td>Route119 — Grass/cave</td>
+<td>24-28</td>
+<td>5%</td>
+<td>Fine hairs and strong eyesight support hunting small forest prey.</td>
+<td>FireRed: normal wild: Route12, Route13</td>
+</tr>
+<tr>
+<td>049</td>
+<td>VENOMOTH</td>
+<td>New wild</td>
+<td>Route121 — Grass/cave</td>
+<td>36-40</td>
+<td>5%</td>
+<td>It hunts insects gathered near lights after dark.</td>
+<td>FireRed: normal wild: Safari Zone North, Safari Zone West</td>
+</tr>
+<tr>
+<td>050</td>
+<td>DIGLETT</td>
+<td>New wild</td>
+<td>Rusturf Tunnel — Grass/cave</td>
+<td>20-24</td>
+<td>4%</td>
+<td>A soil-tilling burrower fits farmland-side tunnel soil.</td>
+<td>FireRed: normal wild: Digletts Cave B1F</td>
+</tr>
+<tr>
+<td>051</td>
+<td>DUGTRIO</td>
+<td>New wild</td>
+<td>Desert Underpass — Grass/cave</td>
+<td>34-38</td>
+<td>4%</td>
+<td>A cooperative burrower fits extensive subterranean earth passages.</td>
+<td>FireRed: normal wild: Digletts Cave B1F</td>
+</tr>
+<tr>
+<td>052</td>
+<td>MEOWTH</td>
+<td>New wild</td>
+<td>Route110 — Grass/cave</td>
+<td>22-26</td>
+<td>5%</td>
+<td>A quiet coin-seeking scavenger fits roads near settlements.</td>
+<td>FireRed: normal wild: Five Island Meadow, One Island Kindle Road</td>
+</tr>
+<tr>
+<td>053</td>
+<td>PERSIAN</td>
+<td>New wild</td>
+<td>Route118 — Grass/cave</td>
+<td>34-38</td>
+<td>5%</td>
+<td>Sensitive whiskers suit a stealthy hunter near settled grassland.</td>
+<td>FireRed: normal wild: Five Island Meadow, One Island Kindle Road</td>
+</tr>
+<tr>
+<td>054</td>
+<td>PSYDUCK</td>
+<td>Retained wild</td>
+<td>Safari Zone Southwest — Surf</td>
+<td>20-30</td>
+<td>60%</td>
+<td>A confused waterside duck fits ponds and calm streams.</td>
+<td>FireRed: normal wild: Celadon City, Cerulean Cave 1F</td>
+</tr>
+<tr>
+<td>055</td>
+<td>GOLDUCK</td>
+<td>Retained wild</td>
+<td>Safari Zone Northwest — Surf</td>
+<td>30-35</td>
+<td>4%</td>
+<td>A strong competitive swimmer needs sizable fresh water.</td>
+<td>FireRed: normal wild: Cerulean Cave 1F, Cerulean Cave B1F</td>
+</tr>
+<tr>
+<td>056</td>
+<td>MANKEY</td>
+<td>New wild</td>
+<td>Route112 — Grass/cave</td>
+<td>22-26</td>
+<td>5%</td>
+<td>An easily angered primate fits wooded route edges and foothills.</td>
+<td>FireRed: normal wild: Rock Tunnel 1F, Rock Tunnel B1F</td>
+</tr>
+<tr>
+<td>057</td>
+<td>PRIMEAPE</td>
+<td>New wild</td>
+<td>Jagged Pass — Grass/cave</td>
+<td>36-40</td>
+<td>5%</td>
+<td>Its explosive aggression suits remote rocky training ground.</td>
+<td>FireRed: normal wild: Cerulean Cave 1F, Route23</td>
+</tr>
+<tr>
+<td>058</td>
+<td>GROWLITHE</td>
+<td>New wild</td>
+<td>Route112 — Grass/cave</td>
+<td>24-28</td>
+<td>5%</td>
+<td>A scent-tracking canine fits open settled routes and warm grassland.</td>
+<td>FireRed: normal wild: Pokemon Mansion 1F, Pokemon Mansion 2F</td>
+</tr>
+<tr>
+<td>059</td>
+<td>ARCANINE</td>
+<td>Evolve</td>
+<td>GROWLITHE: Native evolution from GROWLITHE, method 7, parameter 95.</td>
+<td>-</td>
+<td>-</td>
+<td>A long-distance runner needs broad open terrain.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of GROWLITHE.</td>
+</tr>
+<tr>
+<td>060</td>
+<td>POLIWAG</td>
+<td>New wild</td>
+<td>Route117 — Surf</td>
+<td>20-24</td>
+<td>5%</td>
+<td>Its delicate skin and amphibian form favor fresh ponds.</td>
+<td>FireRed: normal wild: Cerulean Cave 1F, Cerulean Cave B1F</td>
+</tr>
+<tr>
+<td>061</td>
+<td>POLIWHIRL</td>
+<td>New wild</td>
+<td>Route114 — Surf</td>
+<td>30-34</td>
+<td>5%</td>
+<td>A permanently moist skin suits freshwater pools and rivers.</td>
+<td>FireRed: normal wild: Cerulean Cave 1F, Cerulean Cave B1F</td>
+</tr>
+<tr>
+<td>062</td>
+<td>POLIWRATH</td>
+<td>Evolve</td>
+<td>POLIWHIRL: Native evolution from POLIWHIRL, method 7, parameter 97.</td>
+<td>-</td>
+<td>-</td>
+<td>Its endurance supports swimming broad open waterways.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of POLIWHIRL.</td>
+</tr>
+<tr>
+<td>063</td>
+<td>ABRA</td>
+<td>Retained wild</td>
+<td>Route116 — Grass/cave</td>
+<td>7</td>
+<td>10%</td>
+<td>Long sleeping periods fit secluded grass near quiet routes.</td>
+<td>FireRed: normal wild: Route24, Route25</td>
+</tr>
+<tr>
+<td>064</td>
+<td>KADABRA</td>
+<td>New wild</td>
+<td>Route123 — Grass/cave</td>
+<td>32-36</td>
+<td>4%</td>
+<td>Its research-linked psychic origin fits secluded spaces near a city.</td>
+<td>FireRed: normal wild: Cerulean Cave 2F, Cerulean Cave B1F</td>
+</tr>
+<tr>
+<td>065</td>
+<td>ALAKAZAM</td>
+<td>Evolve offline</td>
+<td>KADABRA: Level up at level 37 or higher.</td>
+<td>-</td>
+<td>-</td>
+<td>It favors quiet surroundings where psychic ability compensates for weak muscles.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of KADABRA.</td>
+</tr>
+<tr>
+<td>066</td>
+<td>MACHOP</td>
+<td>Retained wild</td>
+<td>Jagged Pass — Grass/cave</td>
+<td>21</td>
+<td>10%</td>
+<td>Strenuous physical training fits rocky mountain paths.</td>
+<td>FireRed: normal wild: Mt Ember Exterior, Mt Ember Ruby Path 1F</td>
+</tr>
+<tr>
+<td>067</td>
+<td>MACHOKE</td>
+<td>New wild</td>
+<td>Victory Road 1F — Grass/cave</td>
+<td>36-40</td>
+<td>5%</td>
+<td>Its difficult-to-restrain strength suits remote mountain caverns.</td>
+<td>FireRed: normal wild: Cerulean Cave 1F, Cerulean Cave 2F</td>
+</tr>
+<tr>
+<td>068</td>
+<td>MACHAMP</td>
+<td>Evolve offline</td>
+<td>MACHOKE: Level up at level 37 or higher.</td>
+<td>-</td>
+<td>-</td>
+<td>Seeking strong opponents fits the final training caves before the League.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of MACHOKE.</td>
+</tr>
+<tr>
+<td>069</td>
+<td>BELLSPROUT</td>
+<td>New wild</td>
+<td>Route119 — Grass/cave</td>
+<td>22-26</td>
+<td>4%</td>
+<td>A flexible rooted plant fits damp, thick riverside vegetation.</td>
+<td>FireRed: Absent from FireRed normal encounters, but naturally wild in original LeafGreen. Normal-wild LeafGreen exception.</td>
+</tr>
+<tr>
+<td>070</td>
+<td>WEEPINBELL</td>
+<td>New wild</td>
+<td>Route119 — Grass/cave</td>
+<td>32-36</td>
+<td>1%</td>
+<td>It sleeps hanging from branches, so wooded paths suit it.</td>
+<td>FireRed: Absent from FireRed normal encounters, but naturally wild in original LeafGreen. Normal-wild LeafGreen exception.</td>
+</tr>
+<tr>
+<td>071</td>
+<td>VICTREEBEL</td>
+<td>Evolve</td>
+<td>WEEPINBELL: Native evolution from WEEPINBELL, method 7, parameter 98.</td>
+<td>-</td>
+<td>-</td>
+<td>Its lure and ambush feeding fit dense, prey-rich vegetation.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of WEEPINBELL.</td>
+</tr>
+<tr>
+<td>072</td>
+<td>TENTACOOL</td>
+<td>Retained wild</td>
+<td>Route105 — Surf</td>
+<td>5-35</td>
+<td>60%</td>
+<td>A nearly fluid body and stinging tentacles suit coastal sea water.</td>
+<td>FireRed: normal wild: Cerulean City, Cinnabar Island</td>
+</tr>
+<tr>
+<td>073</td>
+<td>TENTACRUEL</td>
+<td>Retained wild</td>
+<td>Abandoned Ship Rooms B1F — Surf</td>
+<td>30-35</td>
+<td>1%</td>
+<td>It lives among complex rocks on the ocean floor.</td>
+<td>FireRed: normal wild: Five Island, Five Island Meadow</td>
+</tr>
+<tr>
+<td>074</td>
+<td>GEODUDE</td>
+<td>Retained wild</td>
+<td>Granite Cave 1F — Grass/cave</td>
+<td>7</td>
+<td>4%</td>
+<td>A boulder-like climber fits mountain paths and rocky caves.</td>
+<td>FireRed: normal wild: Cerulean Cave 1F, Cerulean Cave 2F</td>
+</tr>
+<tr>
+<td>075</td>
+<td>GRAVELER</td>
+<td>Retained wild</td>
+<td>Victory Road B1F — Rock Smash</td>
+<td>30-40</td>
+<td>60%</td>
+<td>It rolls down mountain slopes and smashes obstacles.</td>
+<td>FireRed: normal wild: Cerulean Cave 1F, Cerulean Cave 2F</td>
+</tr>
+<tr>
+<td>076</td>
+<td>GOLEM</td>
+<td>Evolve offline</td>
+<td>GRAVELER: Level up at level 37 or higher.</td>
+<td>-</td>
+<td>-</td>
+<td>The entry specifically places it in volcanic craters near mountain summits.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of GRAVELER.</td>
+</tr>
+<tr>
+<td>077</td>
+<td>PONYTA</td>
+<td>New wild</td>
+<td>Route115 — Grass/cave</td>
+<td>24-28</td>
+<td>1%</td>
+<td>Young horses strengthen their legs by following parents over open ground.</td>
+<td>FireRed: normal wild: Mt Ember Exterior, One Island Kindle Road</td>
+</tr>
+<tr>
+<td>078</td>
+<td>RAPIDASH</td>
+<td>New wild</td>
+<td>Route115 — Grass/cave</td>
+<td>42-46</td>
+<td>1%</td>
+<td>Its entry explicitly describes cantering across fields and plains.</td>
+<td>FireRed: normal wild: Mt Ember Exterior, One Island Kindle Road</td>
+</tr>
+<tr>
+<td>079</td>
+<td>SLOWPOKE</td>
+<td>New wild</td>
+<td>Seafloor Cavern Room6 — Surf</td>
+<td>24-28</td>
+<td>5%</td>
+<td>Its tail-fishing behavior requires calm riverside or cave water.</td>
+<td>FireRed: Absent from FireRed normal encounters, but naturally wild in original LeafGreen. Normal-wild LeafGreen exception.</td>
+</tr>
+<tr>
+<td>080</td>
+<td>SLOWBRO</td>
+<td>New wild</td>
+<td>Seafloor Cavern Room7 — Surf</td>
+<td>38-42</td>
+<td>5%</td>
+<td>A Shellder-bound tail forces it to swim for food.</td>
+<td>FireRed: Absent from FireRed normal encounters, but naturally wild in original LeafGreen. Normal-wild LeafGreen exception.</td>
+</tr>
+<tr>
+<td>081</td>
+<td>MAGNEMITE</td>
+<td>Retained wild</td>
+<td>New Mauville Inside — Grass/cave</td>
+<td>24</td>
+<td>20%</td>
+<td>Powerful magnets make a metal-rich electrical installation suitable.</td>
+<td>FireRed: normal wild: Power Plant</td>
+</tr>
+<tr>
+<td>082</td>
+<td>MAGNETON</td>
+<td>Retained wild</td>
+<td>New Mauville Inside — Grass/cave</td>
+<td>26</td>
+<td>1%</td>
+<td>Its linked magnets and radio emissions fit an abandoned power facility.</td>
+<td>FireRed: normal wild: Cerulean Cave 1F, Cerulean Cave 2F</td>
+</tr>
+<tr>
+<td>083</td>
+<td>FARFETCH'D</td>
+<td>New wild</td>
+<td>Route119 — Grass/cave</td>
+<td>26-30</td>
+<td>10%</td>
+<td>Its dependence on selected plant stalks favors reedy river grassland.</td>
+<td>FireRed: Acquired through an NPC trade in FireRed, not a normal wild encounter.</td>
+</tr>
+<tr>
+<td>084</td>
+<td>DODUO</td>
+<td>Retained wild</td>
+<td>Safari Zone South — Grass/cave</td>
+<td>25</td>
+<td>10%</td>
+<td>A fast, alert runner needs broad open grassland.</td>
+<td>FireRed: normal wild: Route16, Route17</td>
+</tr>
+<tr>
+<td>085</td>
+<td>DODRIO</td>
+<td>Retained wild</td>
+<td>Safari Zone Northwest — Grass/cave</td>
+<td>29</td>
+<td>4%</td>
+<td>Its entry explicitly favors grassy plains that can remain dry.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of DODUO.</td>
+</tr>
+<tr>
+<td>086</td>
+<td>SEEL</td>
+<td>New wild</td>
+<td>Shoal Cave Low Tide Inner Room — Surf</td>
+<td>28-34</td>
+<td>1%</td>
+<td>Uses cold coastal water to hunt below ice and surface to breathe.</td>
+<td>FireRed: normal wild: Four Island Icefall Cave 1F, Four Island Icefall Cave B1F</td>
+</tr>
+<tr>
+<td>087</td>
+<td>DEWGONG</td>
+<td>New wild</td>
+<td>Shoal Cave Low Tide Ice Room — Grass/cave</td>
+<td>38-45</td>
+<td>5%</td>
+<td>Rests on bitterly cold ice, with nearby water available for feeding.</td>
+<td>FireRed: normal wild: Four Island Icefall Cave Back, Four Island Icefall Cave Entrance</td>
+</tr>
+<tr>
+<td>088</td>
+<td>GRIMER</td>
+<td>Retained wild</td>
+<td>Fiery Path — Grass/cave</td>
+<td>14</td>
+<td>1%</td>
+<td>Feeds on filthy wastewater and polluted seawater around neglected infrastructure.</td>
+<td>FireRed: normal wild: Celadon City, Pokemon Mansion 1F</td>
+</tr>
+<tr>
+<td>089</td>
+<td>MUK</td>
+<td>New wild</td>
+<td>Abandoned Ship Hidden Floor Corridors — Surf</td>
+<td>40-46</td>
+<td>5%</td>
+<td>Favors warm humid places where refuse and contaminated sludge accumulate.</td>
+<td>FireRed: Absent from FireRed normal encounters, but naturally wild in original LeafGreen. Normal-wild LeafGreen exception.</td>
+</tr>
+<tr>
+<td>090</td>
+<td>SHELLDER</td>
+<td>New wild</td>
+<td>Shoal Cave Low Tide Entrance Room — Surf</td>
+<td>25-32</td>
+<td>1%</td>
+<td>Sleeps buried in the seabed, making sheltered coastal shallows appropriate.</td>
+<td>FireRed: normal wild: Cinnabar Island, Five Island</td>
+</tr>
+<tr>
+<td>091</td>
+<td>CLOYSTER</td>
+<td>Evolve</td>
+<td>SHELLDER: Native evolution from SHELLDER, method 7, parameter 97.</td>
+<td>-</td>
+<td>-</td>
+<td>A marine shellfish that propels itself through seawater by expelling water.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of SHELLDER.</td>
+</tr>
+<tr>
+<td>092</td>
+<td>GASTLY</td>
+<td>New wild</td>
+<td>Mt. Pyre 1F — Grass/cave</td>
+<td>25-31</td>
+<td>5%</td>
+<td>Needs shelter from wind, which otherwise disperses its gaseous body.</td>
+<td>FireRed: normal wild: Five Island Lost Cave Room1, Five Island Lost Cave Room10</td>
+</tr>
+<tr>
+<td>093</td>
+<td>HAUNTER</td>
+<td>New wild</td>
+<td>Mt. Pyre 3F — Grass/cave</td>
+<td>32-39</td>
+<td>5%</td>
+<td>Lurks in darkness and stalks living prey, fitting enclosed haunted rooms.</td>
+<td>FireRed: normal wild: Five Island Lost Cave Room1, Five Island Lost Cave Room10</td>
+</tr>
+<tr>
+<td>094</td>
+<td>GENGAR</td>
+<td>Evolve offline</td>
+<td>HAUNTER: Level up at level 37 or higher.</td>
+<td>-</td>
+<td>-</td>
+<td>Ambushes from shadows, favoring the darkest interior of a haunted tower.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of HAUNTER.</td>
+</tr>
+<tr>
+<td>095</td>
+<td>ONIX</td>
+<td>New wild</td>
+<td>Granite Cave B2F — Grass/cave</td>
+<td>28-35</td>
+<td>5%</td>
+<td>Navigates underground with an internal magnetic sense while tunneling through rock.</td>
+<td>FireRed: normal wild: Rock Tunnel 1F, Rock Tunnel B1F</td>
+</tr>
+<tr>
+<td>096</td>
+<td>DROWZEE</td>
+<td>New wild</td>
+<td>Route110 — Grass/cave</td>
+<td>25-31</td>
+<td>5%</td>
+<td>Feeds on human dreams, so settled grassy routes near towns fit its behavior.</td>
+<td>FireRed: normal wild: Route11, Three Island Berry Forest</td>
+</tr>
+<tr>
+<td>097</td>
+<td>HYPNO</td>
+<td>New wild</td>
+<td>Route121 — Grass/cave</td>
+<td>35-42</td>
+<td>4%</td>
+<td>Seeks prey through hypnosis and can occupy secluded places close to people.</td>
+<td>FireRed: normal wild: Three Island Berry Forest</td>
+</tr>
+<tr>
+<td>098</td>
+<td>KRABBY</td>
+<td>New wild</td>
+<td>Route109 — Surf</td>
+<td>25-31</td>
+<td>5%</td>
+<td>Digs territorial burrows along sandy beaches and the adjoining shallow water.</td>
+<td>FireRed: normal wild: Cerulean City, Cinnabar Island</td>
+</tr>
+<tr>
+<td>099</td>
+<td>KINGLER</td>
+<td>New wild</td>
+<td>Route125 — Surf</td>
+<td>35-43</td>
+<td>5%</td>
+<td>A coastal crab whose heavy claw favors established near-shore territory.</td>
+<td>FireRed: Absent from FireRed normal encounters, but naturally wild in original LeafGreen. Normal-wild LeafGreen exception.</td>
+</tr>
+<tr>
+<td>100</td>
+<td>VOLTORB</td>
+<td>Retained wild</td>
+<td>New Mauville Entrance — Grass/cave</td>
+<td>24</td>
+<td>20%</td>
+<td>Its explosive ball-like body is associated with electric industrial sites.</td>
+<td>FireRed: normal wild: Power Plant, Route10</td>
+</tr>
+<tr>
+<td>101</td>
+<td>ELECTRODE</td>
+<td>Retained wild</td>
+<td>New Mauville Inside — Grass/cave</td>
+<td>26</td>
+<td>1%</td>
+<td>Feeds on electricity and forms dense groups inside power plants.</td>
+<td>FireRed: normal wild: Cerulean Cave 1F, Cerulean Cave 2F</td>
+</tr>
+<tr>
+<td>102</td>
+<td>EXEGGCUTE</td>
+<td>New wild</td>
+<td>Safari Zone Northwest — Grass/cave</td>
+<td>25-31</td>
+<td>5%</td>
+<td>Its clustered eggs develop together, fitting protected woodland with plant cover.</td>
+<td>FireRed: normal wild: Safari Zone Center, Safari Zone East</td>
+</tr>
+<tr>
+<td>103</td>
+<td>EXEGGUTOR</td>
+<td>Evolve</td>
+<td>EXEGGCUTE: Native evolution from EXEGGCUTE, method 7, parameter 98.</td>
+<td>-</td>
+<td>-</td>
+<td>A tropical plant whose heads grow in strong sunlight.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of EXEGGCUTE.</td>
+</tr>
+<tr>
+<td>104</td>
+<td>CUBONE</td>
+<td>New wild</td>
+<td>Mt. Pyre 2F — Grass/cave</td>
+<td>25-31</td>
+<td>5%</td>
+<td>Mourns its mother and is traditionally associated with graves and rocky shelter.</td>
+<td>FireRed: normal wild: Pokemon Tower 3F, Pokemon Tower 4F</td>
+</tr>
+<tr>
+<td>105</td>
+<td>MAROWAK</td>
+<td>New wild</td>
+<td>Mt. Pyre 6F — Grass/cave</td>
+<td>35-43</td>
+<td>5%</td>
+<td>A hardened survivor of Cubone's grief, fitting deeper ancestral burial chambers.</td>
+<td>FireRed: normal wild: Seven Island Sevault Canyon, Victory Road 1F</td>
+</tr>
+<tr>
+<td>106</td>
+<td>HITMONLEE</td>
+<td>Evolve</td>
+<td>TYROGUE: Native evolution from TYROGUE, method 8, parameter 20.</td>
+<td>-</td>
+<td>-</td>
+<td>Trains powerful springlike kicks, fitting rugged ground used by strong fighters.</td>
+<td>FireRed: A choice of one Fighting Dojo gift; not normal wild encounters.</td>
+</tr>
+<tr>
+<td>107</td>
+<td>HITMONCHAN</td>
+<td>Evolve</td>
+<td>TYROGUE: Native evolution from TYROGUE, method 10, parameter 20.</td>
+<td>-</td>
+<td>-</td>
+<td>Practices relentless boxing, fitting caves and trails that demand physical endurance.</td>
+<td>FireRed: A choice of one Fighting Dojo gift; not normal wild encounters.</td>
+</tr>
+<tr>
+<td>108</td>
+<td>LICKITUNG</td>
+<td>New wild</td>
+<td>Route120 — Grass/cave</td>
+<td>28-35</td>
+<td>4%</td>
+<td>Explores unfamiliar food and objects with its tongue, fitting diverse vegetation near water.</td>
+<td>FireRed: Acquired through an NPC trade in FireRed, not a normal wild encounter.</td>
+</tr>
+<tr>
+<td>109</td>
+<td>KOFFING</td>
+<td>Retained wild</td>
+<td>Fiery Path — Grass/cave</td>
+<td>15</td>
+<td>20%</td>
+<td>Its body holds volatile poisonous gas, making smoky enclosed ruins plausible.</td>
+<td>FireRed: normal wild: Celadon City, Pokemon Mansion 1F</td>
+</tr>
+<tr>
+<td>110</td>
+<td>WEEZING</td>
+<td>New wild</td>
+<td>Fiery Path — Grass/cave</td>
+<td>38-45</td>
+<td>5%</td>
+<td>Consumes fumes released by rubbish and thrives where polluted gases gather.</td>
+<td>FireRed: normal wild: Pokemon Mansion 1F, Pokemon Mansion 2F</td>
+</tr>
+<tr>
+<td>111</td>
+<td>RHYHORN</td>
+<td>Retained wild</td>
+<td>Safari Zone Northwest — Grass/cave</td>
+<td>27</td>
+<td>20%</td>
+<td>Charges without stopping, needing broad terrain rather than cramped rooms.</td>
+<td>FireRed: normal wild: Safari Zone Center, Safari Zone North</td>
+</tr>
+<tr>
+<td>112</td>
+<td>RHYDON</td>
+<td>Evolve</td>
+<td>RHYHORN: Native evolution from RHYHORN, method 4, parameter 42.</td>
+<td>-</td>
+<td>-</td>
+<td>Its drilling horn and tough bipedal build fit rocky terrain and deep caves.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of RHYHORN.</td>
+</tr>
+<tr>
+<td>113</td>
+<td>CHANSEY</td>
+<td>New wild</td>
+<td>Safari Zone Southwest — Grass/cave</td>
+<td>28-36</td>
+<td>4%</td>
+<td>A gentle egg-laying Pokemon suited to sheltered grassy refuges with ample food.</td>
+<td>FireRed: normal wild: Safari Zone Center, Safari Zone North</td>
+</tr>
+<tr>
+<td>114</td>
+<td>TANGELA</td>
+<td>New wild</td>
+<td>Route119 — Grass/cave</td>
+<td>28-35</td>
+<td>10%</td>
+<td>Its constantly regrowing vines blend into lush, tangled vegetation.</td>
+<td>FireRed: normal wild: One Island Treasure Beach, Route21 North</td>
+</tr>
+<tr>
+<td>115</td>
+<td>KANGASKHAN</td>
+<td>New wild</td>
+<td>Safari Zone South — Grass/cave</td>
+<td>35-43</td>
+<td>1%</td>
+<td>A fiercely protective parent needs a safe open range for its young.</td>
+<td>FireRed: normal wild: Safari Zone East, Safari Zone West</td>
+</tr>
+<tr>
+<td>116</td>
+<td>HORSEA</td>
+<td>Retained wild</td>
+<td>Route132 — Super Rod</td>
+<td>25-30</td>
+<td>15%</td>
+<td>An agile marine swimmer that uses ink to escape, fitting sheltered coastal waters.</td>
+<td>FireRed: normal wild: Cerulean City, Cinnabar Island</td>
+</tr>
+<tr>
+<td>117</td>
+<td>SEADRA</td>
+<td>New wild</td>
+<td>Route134 — Super Rod</td>
+<td>35-42</td>
+<td>4%</td>
+<td>A spiny marine predator that defends its underwater nesting area.</td>
+<td>FireRed: normal wild: Cinnabar Island, Five Island</td>
+</tr>
+<tr>
+<td>118</td>
+<td>GOLDEEN</td>
+<td>Retained wild</td>
+<td>Route120 — Surf</td>
+<td>20-30</td>
+<td>1%</td>
+<td>Swims upstream through freshwater rivers and waterfalls in breeding season.</td>
+<td>FireRed: normal wild: Cerulean Cave 1F, Cerulean Cave B1F</td>
+</tr>
+<tr>
+<td>119</td>
+<td>SEAKING</td>
+<td>Retained wild</td>
+<td>Safari Zone Southwest — Super Rod</td>
+<td>30-35</td>
+<td>15%</td>
+<td>Excavates protected spawning holes in rocky stream beds.</td>
+<td>FireRed: normal wild: Fuchsia City, Safari Zone Center</td>
+</tr>
+<tr>
+<td>120</td>
+<td>STARYU</td>
+<td>Retained wild</td>
+<td>Lilycove City — Super Rod</td>
+<td>25-30</td>
+<td>15%</td>
+<td>Gathers at night near the sea and regenerates lost arms.</td>
+<td>FireRed: Absent from FireRed normal encounters, but naturally wild in original LeafGreen. Normal-wild LeafGreen exception.</td>
+</tr>
+<tr>
+<td>121</td>
+<td>STARMIE</td>
+<td>Evolve</td>
+<td>STARYU: Native evolution from STARYU, method 7, parameter 97.</td>
+<td>-</td>
+<td>-</td>
+<td>Its jewel-like body belongs in calm sea water reflecting the night sky.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of STARYU.</td>
+</tr>
+<tr>
+<td>122</td>
+<td>MR. MIME</td>
+<td>New wild</td>
+<td>Route117 — Grass/cave</td>
+<td>30-38</td>
+<td>5%</td>
+<td>An accomplished mimic of people, making settled routes more fitting than remote wilderness.</td>
+<td>FireRed: Acquired through an NPC trade in FireRed, not a normal wild encounter.</td>
+</tr>
+<tr>
+<td>123</td>
+<td>SCYTHER</td>
+<td>New wild</td>
+<td>Safari Zone Northwest — Grass/cave</td>
+<td>30-38</td>
+<td>5%</td>
+<td>Moves rapidly through woodland and slices even thick logs with its scythes.</td>
+<td>FireRed: normal wild: Safari Zone Center, Safari Zone East</td>
+</tr>
+<tr>
+<td>124</td>
+<td>JYNX</td>
+<td>Evolve</td>
+<td>SMOOCHUM: Native evolution from SMOOCHUM, method 4, parameter 30.</td>
+<td>-</td>
+<td>-</td>
+<td>Its rhythmic movements accompany a species found in icy caves in Johto.</td>
+<td>FireRed: Acquired through an NPC trade in FireRed, not a normal wild encounter.</td>
+</tr>
+<tr>
+<td>125</td>
+<td>ELECTABUZZ</td>
+<td>New wild</td>
+<td>New Mauville Inside — Grass/cave</td>
+<td>30-38</td>
+<td>5%</td>
+<td>Climbs toward lightning during storms and can inhabit electrical installations.</td>
+<td>FireRed: normal wild: Power Plant</td>
+</tr>
+<tr>
+<td>126</td>
+<td>MAGMAR</td>
+<td>New wild</td>
+<td>Fiery Path — Grass/cave</td>
+<td>32-40</td>
+<td>5%</td>
+<td>Radiates enough heat to ignite vegetation, favoring bare volcanic shelter.</td>
+<td>FireRed: Absent from FireRed normal encounters, but naturally wild in original LeafGreen. Normal-wild LeafGreen exception.</td>
+</tr>
+<tr>
+<td>127</td>
+<td>PINSIR</td>
+<td>Retained wild</td>
+<td>Safari Zone Northwest — Grass/cave</td>
+<td>27</td>
+<td>4%</td>
+<td>Works through thick timber and shelters underground from cold nights.</td>
+<td>FireRed: Absent from FireRed normal encounters, but naturally wild in original LeafGreen. Normal-wild LeafGreen exception.</td>
+</tr>
+<tr>
+<td>128</td>
+<td>TAUROS</td>
+<td>New wild</td>
+<td>Safari Zone North — Grass/cave</td>
+<td>32-40</td>
+<td>5%</td>
+<td>A restless charging herd animal needs open grazing country and scattered trees.</td>
+<td>FireRed: normal wild: Safari Zone North, Safari Zone West</td>
+</tr>
+<tr>
+<td>129</td>
+<td>MAGIKARP</td>
+<td>Retained wild</td>
+<td>Route102 — Old Rod</td>
+<td>5-10</td>
+<td>70%</td>
+<td>Weak swimming leaves it concentrated in ponds and quiet pools.</td>
+<td>FireRed: normal wild: Celadon City, Cerulean Cave 1F</td>
+</tr>
+<tr>
+<td>130</td>
+<td>GYARADOS</td>
+<td>Retained wild</td>
+<td>Sootopolis City — Super Rod</td>
+<td>35-40</td>
+<td>15%</td>
+<td>A violent large aquatic predator fits deep lakes or forceful river mouths.</td>
+<td>FireRed: normal wild: Cerulean Cave 1F, Cerulean Cave B1F</td>
+</tr>
+<tr>
+<td>131</td>
+<td>LAPRAS</td>
+<td>New wild</td>
+<td>Shoal Cave Low Tide Inner Room — Surf</td>
+<td>35-43</td>
+<td>4%</td>
+<td>A scarce singing sea Pokemon suits secluded cold water away from busy coasts.</td>
+<td>FireRed: normal wild: Four Island Icefall Cave Back</td>
+</tr>
+<tr>
+<td>132</td>
+<td>DITTO</td>
+<td>Retained wild</td>
+<td>Desert Underpass — Grass/cave</td>
+<td>38</td>
+<td>20%</td>
+<td>Its mutable cells allow a broad range, with a secluded cave preserving its original cave association.</td>
+<td>FireRed: normal wild: Cerulean Cave 1F, Cerulean Cave 2F</td>
+</tr>
+<tr>
+<td>133</td>
+<td>EEVEE</td>
+<td>New wild</td>
+<td>Route117 — Grass/cave</td>
+<td>20-25</td>
+<td>4%</td>
+<td>Responds strongly to its surroundings, making diverse settled grassland an apt refuge.</td>
+<td>FireRed: Eevee is a Celadon rooftop gift in FireRed.</td>
+</tr>
+<tr>
+<td>134</td>
+<td>VAPOREON</td>
+<td>Evolve</td>
+<td>EEVEE: Native evolution from EEVEE, method 7, parameter 97.</td>
+<td>-</td>
+<td>-</td>
+<td>Its fins and gills make freshwater and sheltered aquatic habitats suitable.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of EEVEE.</td>
+</tr>
+<tr>
+<td>135</td>
+<td>JOLTEON</td>
+<td>Evolve</td>
+<td>EEVEE: Native evolution from EEVEE, method 7, parameter 96.</td>
+<td>-</td>
+<td>-</td>
+<td>Amplifies static electricity in its fur, fitting electrical sites and storm-exposed fields.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of EEVEE.</td>
+</tr>
+<tr>
+<td>136</td>
+<td>FLAREON</td>
+<td>Evolve</td>
+<td>EEVEE: Native evolution from EEVEE, method 7, parameter 95.</td>
+<td>-</td>
+<td>-</td>
+<td>Releases intense body heat through its fur, fitting warm rocky slopes.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of EEVEE.</td>
+</tr>
+<tr>
+<td>137</td>
+<td>PORYGON</td>
+<td>New wild</td>
+<td>New Mauville Inside — Grass/cave</td>
+<td>30-38</td>
+<td>5%</td>
+<td>An artificial digital organism belongs around abandoned computing and electrical equipment.</td>
+<td>FireRed: Porygon is exchanged for Game Corner coins, not found in normal encounters.</td>
+</tr>
+<tr>
+<td>138</td>
+<td>OMANYTE</td>
+<td>New wild</td>
+<td>Underwater Route124 — Underwater</td>
+<td>25-32</td>
+<td>5%</td>
+<td>An ancient shelled marine animal can persist in protected seabed refuges.</td>
+<td>FireRed: Revived from its fossil or Old Amber in Cinnabar Lab, not found in ordinary wild tables.</td>
+</tr>
+<tr>
+<td>139</td>
+<td>OMASTAR</td>
+<td>Evolve</td>
+<td>OMANYTE: Native evolution from OMANYTE, method 4, parameter 40.</td>
+<td>-</td>
+<td>-</td>
+<td>A slow, heavily shelled marine hunter fits a sheltered deep-water refuge.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of OMANYTE.</td>
+</tr>
+<tr>
+<td>140</td>
+<td>KABUTO</td>
+<td>New wild</td>
+<td>Shoal Cave Low Tide Entrance Room — Surf</td>
+<td>25-32</td>
+<td>4%</td>
+<td>Rare unchanged survivors of an ancient seafloor lineage favor quiet coastal shallows.</td>
+<td>FireRed: Revived from its fossil or Old Amber in Cinnabar Lab, not found in ordinary wild tables.</td>
+</tr>
+<tr>
+<td>141</td>
+<td>KABUTOPS</td>
+<td>Evolve</td>
+<td>KABUTO: Native evolution from KABUTO, method 4, parameter 40.</td>
+<td>-</td>
+<td>-</td>
+<td>An ancient water hunter beginning to adapt to land fits shallow marine cave margins.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of KABUTO.</td>
+</tr>
+<tr>
+<td>142</td>
+<td>AERODACTYL</td>
+<td>New wild</td>
+<td>Meteor Falls 1F 1R — Grass/cave</td>
+<td>40-48</td>
+<td>5%</td>
+<td>An ancient aerial predator suits exposed cliffs and high rocky caverns.</td>
+<td>FireRed: Revived from its fossil or Old Amber in Cinnabar Lab, not found in ordinary wild tables.</td>
+</tr>
+<tr>
+<td>143</td>
+<td>SNORLAX</td>
+<td>New wild</td>
+<td>Route115 — Grass/cave</td>
+<td>35-43</td>
+<td>5%</td>
+<td>Spends most of its time feeding and sleeping, favoring food-rich routes near woods.</td>
+<td>FireRed: Snorlax is a scripted sleeping roadblock, not a normal encounter-table species.</td>
+</tr>
+<tr>
+<td>144</td>
+<td>ARTICUNO</td>
+<td>Visible encounter</td>
+<td>MAP_SHOAL_CAVE_LOW_TIDE_ICE_ROOM</td>
+<td>-</td>
+<td>-</td>
+<td>Its wings chill the air and summon snow, making the coldest cave the closest ecological match.</td>
+<td>FireRed: A scripted legendary battle, not an ordinary encounter-table species.</td>
+</tr>
+<tr>
+<td>145</td>
+<td>ZAPDOS</td>
+<td>Visible encounter</td>
+<td>MAP_NEW_MAUVILLE_INSIDE</td>
+<td>-</td>
+<td>-</td>
+<td>Gains strength from lightning and occupies electrical or storm-filled locations.</td>
+<td>FireRed: A scripted legendary battle, not an ordinary encounter-table species.</td>
+</tr>
+<tr>
+<td>146</td>
+<td>MOLTRES</td>
+<td>Visible encounter</td>
+<td>MAP_MT_CHIMNEY</td>
+<td>-</td>
+<td>-</td>
+<td>Recovers by bathing in volcanic magma, strongly favoring active volcanic caverns.</td>
+<td>FireRed: A scripted legendary battle, not an ordinary encounter-table species.</td>
+</tr>
+<tr>
+<td>147</td>
+<td>DRATINI</td>
+<td>New wild</td>
+<td>Meteor Falls B1F 2R — Surf</td>
+<td>25-30</td>
+<td>1%</td>
+<td>A growing aquatic dragon needs secluded deep fresh water in a protected cave.</td>
+<td>FireRed: normal wild: Safari Zone Center, Safari Zone East</td>
+</tr>
+<tr>
+<td>148</td>
+<td>DRAGONAIR</td>
+<td>New wild</td>
+<td>Meteor Falls B1F 1R — Surf</td>
+<td>35-43</td>
+<td>1%</td>
+<td>Its stored energy affects weather, fitting secluded cave pools and rain-fed water.</td>
+<td>FireRed: normal wild: Safari Zone Center, Safari Zone East</td>
+</tr>
+<tr>
+<td>149</td>
+<td>DRAGONITE</td>
+<td>Evolve</td>
+<td>DRAGONAIR: Native evolution from DRAGONAIR, method 4, parameter 55.</td>
+<td>-</td>
+<td>-</td>
+<td>Guides ships through storms and crosses oceans rapidly, favoring open sea routes.</td>
+<td>FireRed: Not normally wild in original FireRed; obtained by evolution of DRAGONAIR.</td>
+</tr>
+<tr>
+<td>150</td>
+<td>MEWTWO</td>
+<td>Visible encounter</td>
+<td>MAP_ABANDONED_SHIP_HIDDEN_FLOOR_ROOMS</td>
+<td>-</td>
+<td>-</td>
+<td>A powerful artificial Pokemon seeks isolation, paralleling its original deep-cave refuge.</td>
+<td>FireRed: A scripted legendary battle, not an ordinary encounter-table species.</td>
+</tr>
+<tr>
+<td>151</td>
+<td>MEW</td>
+<td>Ticket encounter</td>
+<td>Faraway Island</td>
+<td>-</td>
+<td>-</td>
+<td>Its invisibility allows it to remain unnoticed in a dense, secluded refuge.</td>
+<td>FireRed: FireRed has no native normal or scripted Mew encounter; Mew must come from an external distribution or transfer.</td>
+</tr>
+<tr>
+<td>152</td>
+<td>CHIKORITA</td>
+<td>New wild</td>
+<td>Route117 — Grass/cave</td>
+<td>20-24</td>
+<td>10%</td>
+<td>Its fragrant leaf calms nearby animals, fitting sunny gardens and quiet green routes.</td>
+<td>Silver: One chosen Johto starter is given in Elm's Lab in original Silver.</td>
+</tr>
+<tr>
+<td>153</td>
+<td>BAYLEEF</td>
+<td>Evolve</td>
+<td>CHIKORITA: Native evolution from CHIKORITA, method 4, parameter 16.</td>
+<td>-</td>
+<td>-</td>
+<td>Aromatic shoots around its neck favor lush, sunlit shrubland.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of CHIKORITA.</td>
+</tr>
+<tr>
+<td>154</td>
+<td>MEGANIUM</td>
+<td>Evolve</td>
+<td>BAYLEEF: Native evolution from BAYLEEF, method 4, parameter 32.</td>
+<td>-</td>
+<td>-</td>
+<td>Its soothing flower suits a peaceful reserve or flowering countryside.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of BAYLEEF.</td>
+</tr>
+<tr>
+<td>155</td>
+<td>CYNDAQUIL</td>
+<td>New wild</td>
+<td>Fiery Path — Grass/cave</td>
+<td>20-24</td>
+<td>4%</td>
+<td>Its defensive back flames suit sheltered terrain around a warm volcanic slope.</td>
+<td>Silver: One chosen Johto starter is given in Elm's Lab in original Silver.</td>
+</tr>
+<tr>
+<td>156</td>
+<td>QUILAVA</td>
+<td>Evolve</td>
+<td>CYNDAQUIL: Native evolution from CYNDAQUIL, method 4, parameter 14.</td>
+<td>-</td>
+<td>-</td>
+<td>It creates superheated air and darts rapidly, favoring open volcanic ledges.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of CYNDAQUIL.</td>
+</tr>
+<tr>
+<td>157</td>
+<td>TYPHLOSION</td>
+<td>Evolve</td>
+<td>QUILAVA: Native evolution from QUILAVA, method 4, parameter 36.</td>
+<td>-</td>
+<td>-</td>
+<td>Its intense heat haze and explosive fire fit a remote volcanic interior.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of QUILAVA.</td>
+</tr>
+<tr>
+<td>158</td>
+<td>TOTODILE</td>
+<td>New wild</td>
+<td>Route102 — Surf</td>
+<td>20-24</td>
+<td>5%</td>
+<td>A small but forceful biting crocodilian belongs along sheltered freshwater banks.</td>
+<td>Silver: One chosen Johto starter is given in Elm's Lab in original Silver.</td>
+</tr>
+<tr>
+<td>159</td>
+<td>CROCONAW</td>
+<td>Evolve</td>
+<td>TOTODILE: Native evolution from TOTODILE, method 4, parameter 18.</td>
+<td>-</td>
+<td>-</td>
+<td>Its gripping jaws make it a plausible ambush predator in vegetated rivers.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of TOTODILE.</td>
+</tr>
+<tr>
+<td>160</td>
+<td>FERALIGATR</td>
+<td>Evolve</td>
+<td>CROCONAW: Native evolution from CROCONAW, method 4, parameter 30.</td>
+<td>-</td>
+<td>-</td>
+<td>Powerful hind legs and intimidating jaws suit a large river predator near shore.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of CROCONAW.</td>
+</tr>
+<tr>
+<td>161</td>
+<td>SENTRET</td>
+<td>New wild</td>
+<td>Route101 — Grass/cave</td>
+<td>23-28</td>
+<td>5%</td>
+<td>Groups keep watch while others sleep, fitting open early-route grass with clear sightlines.</td>
+<td>Silver: normal wild: Route 1, Route 29</td>
+</tr>
+<tr>
+<td>162</td>
+<td>FURRET</td>
+<td>New wild</td>
+<td>Route116 — Grass/cave</td>
+<td>30-36</td>
+<td>5%</td>
+<td>Its slender body escapes through narrow gaps, fitting hedges and rocky grassland.</td>
+<td>Silver: normal wild: Route 1</td>
+</tr>
+<tr>
+<td>163</td>
+<td>HOOTHOOT</td>
+<td>Retained wild</td>
+<td>Safari Zone Southeast — Grass/cave</td>
+<td>35</td>
+<td>5%</td>
+<td>A clocklike woodland owl suits wooded routes corresponding to its original forest encounters.</td>
+<td>Silver: normal wild: National Park, Route 1</td>
+</tr>
+<tr>
+<td>164</td>
+<td>NOCTOWL</td>
+<td>New wild</td>
+<td>Route119 — Grass/cave</td>
+<td>34-40</td>
+<td>10%</td>
+<td>Its silent wings and low-light hunting vision favor deep tree cover.</td>
+<td>Silver: normal wild: Route 13, Route 14</td>
+</tr>
+<tr>
+<td>165</td>
+<td>LEDYBA</td>
+<td>Retained wild</td>
+<td>Safari Zone Northeast — Grass/cave</td>
+<td>33</td>
+<td>10%</td>
+<td>Scent communication and original park encounters favor leafy gardens and woodland edges.</td>
+<td>Silver: normal wild: Route 2, Route 30</td>
+</tr>
+<tr>
+<td>166</td>
+<td>LEDIAN</td>
+<td>New wild</td>
+<td>Route120 — Grass/cave</td>
+<td>33-38</td>
+<td>10%</td>
+<td>It draws energy from starlight in clean air, favoring unpolluted high wooded routes.</td>
+<td>Silver: normal wild: Route 2</td>
+</tr>
+<tr>
+<td>167</td>
+<td>SPINARAK</td>
+<td>Retained wild</td>
+<td>Safari Zone Southeast — Grass/cave</td>
+<td>33</td>
+<td>10%</td>
+<td>Vibration-sensitive webs need bushes and branches supporting an ambush site.</td>
+<td>Silver: Absent from Silver normal encounters, but naturally wild in original Gold. Normal-wild Gold exception.</td>
+</tr>
+<tr>
+<td>168</td>
+<td>ARIADOS</td>
+<td>New wild</td>
+<td>Route120 — Grass/cave</td>
+<td>34-40</td>
+<td>5%</td>
+<td>Hooked feet let it climb walls and trees while strong silk traps prey.</td>
+<td>Silver: Absent from Silver normal encounters, but naturally wild in original Gold. Normal-wild Gold exception.</td>
+</tr>
+<tr>
+<td>169</td>
+<td>CROBAT</td>
+<td>Evolve</td>
+<td>GOLBAT: Native evolution from GOLBAT, method 1, parameter 0.</td>
+<td>-</td>
+<td>-</td>
+<td>Alternating pairs of wings sustain long flights, fitting spacious deep cave roosts.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of GOLBAT.</td>
+</tr>
+<tr>
+<td>170</td>
+<td>CHINCHOU</td>
+<td>Retained wild</td>
+<td>Underwater Route124 — Underwater</td>
+<td>20-30</td>
+<td>30%</td>
+<td>It lives beyond sunlight and carries electric antennae, favoring dark underwater routes.</td>
+<td>Silver: normal wild: Cinnabar Island, New Bark Town</td>
+</tr>
+<tr>
+<td>171</td>
+<td>LANTURN</td>
+<td>New wild</td>
+<td>Underwater Route126 — Underwater</td>
+<td>35-42</td>
+<td>5%</td>
+<td>Its luminous organs illuminate deep seas, so submerged ocean routes match its ecology.</td>
+<td>Silver: normal wild: Cinnabar Island, New Bark Town</td>
+</tr>
+<tr>
+<td>172</td>
+<td>PICHU</td>
+<td>Breed</td>
+<td>PIKACHU, DITTO: Breed PIKACHU with Ditto.</td>
+<td>-</td>
+<td>-</td>
+<td>A young electric Pokemon fits the same wooded reserve as its Pikachu relatives.</td>
+<td>Silver: In original Silver this baby species is obtained by breeding its family, not by normal wild encounters. Crystal's Odd Egg is not part of this reference.</td>
+</tr>
+<tr>
+<td>173</td>
+<td>CLEFFA</td>
+<td>Breed</td>
+<td>CLEFAIRY, DITTO: Breed CLEFAIRY with Ditto.</td>
+<td>-</td>
+<td>-</td>
+<td>It gathers beneath shooting stars, suggesting meteor-strewn caves and their nearby cliffs.</td>
+<td>Silver: In original Silver this baby species is obtained by breeding its family, not by normal wild encounters. Crystal's Odd Egg is not part of this reference.</td>
+</tr>
+<tr>
+<td>174</td>
+<td>IGGLYBUFF</td>
+<td>Breed</td>
+<td>JIGGLYPUFF, DITTO: Breed JIGGLYPUFF with Ditto.</td>
+<td>-</td>
+<td>-</td>
+<td>Its bouncy body and prolonged singing fit quiet grass near its Jigglypuff relatives.</td>
+<td>Silver: In original Silver this baby species is obtained by breeding its family, not by normal wild encounters. Crystal's Odd Egg is not part of this reference.</td>
+</tr>
+<tr>
+<td>175</td>
+<td>TOGEPI</td>
+<td>New wild</td>
+<td>Route104 — Grass/cave</td>
+<td>20-24</td>
+<td>4%</td>
+<td>It stores shared happiness in its shell, favoring calm countryside near people and care facilities.</td>
+<td>Silver: Elm's aide gives the Togepi Egg in Violet Pokemon Center; no ordinary Silver wild encounter.</td>
+</tr>
+<tr>
+<td>176</td>
+<td>TOGETIC</td>
+<td>Evolve</td>
+<td>TOGEPI: Native evolution from TOGEPI, method 1, parameter 0.</td>
+<td>-</td>
+<td>-</td>
+<td>It seeks kindhearted people to share good fortune, fitting peaceful orchards and routes.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of TOGEPI.</td>
+</tr>
+<tr>
+<td>177</td>
+<td>NATU</td>
+<td>Retained wild</td>
+<td>Safari Zone South — Grass/cave</td>
+<td>25</td>
+<td>10%</td>
+<td>It eats shoots from short savanna trees, making a grassy reserve a close habitat match.</td>
+<td>Silver: normal wild: Ruins Of Alph Outside</td>
+</tr>
+<tr>
+<td>178</td>
+<td>XATU</td>
+<td>Retained wild</td>
+<td>Safari Zone North — Grass/cave</td>
+<td>29</td>
+<td>4%</td>
+<td>Its watchful, prophetic nature suits elevated open places beside wooded savanna.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of NATU.</td>
+</tr>
+<tr>
+<td>179</td>
+<td>MAREEP</td>
+<td>Retained wild</td>
+<td>Safari Zone Southeast — Grass/cave</td>
+<td>34</td>
+<td>20%</td>
+<td>Wool builds static while it grazes, matching pastoral route grass instead of machinery.</td>
+<td>Silver: normal wild: Route 32, Route 42</td>
+</tr>
+<tr>
+<td>180</td>
+<td>FLAAFFY</td>
+<td>New wild</td>
+<td>Route118 — Grass/cave</td>
+<td>32-38</td>
+<td>4%</td>
+<td>Its insulating skin and charged fleece fit the same grassy uplands as Mareep.</td>
+<td>Silver: normal wild: Route 42, Route 43</td>
+</tr>
+<tr>
+<td>181</td>
+<td>AMPHAROS</td>
+<td>Evolve</td>
+<td>FLAAFFY: Native evolution from FLAAFFY, method 4, parameter 30.</td>
+<td>-</td>
+<td>-</td>
+<td>Its long-distance beacon suggests open coastal grass where its light can be seen widely.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of FLAAFFY.</td>
+</tr>
+<tr>
+<td>182</td>
+<td>BELLOSSOM</td>
+<td>Evolve</td>
+<td>GLOOM: Native evolution from GLOOM, method 7, parameter 93.</td>
+<td>-</td>
+<td>-</td>
+<td>Sunlight deepens its flowers and drives its weather dances, favoring bright gardens.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of GLOOM.</td>
+</tr>
+<tr>
+<td>183</td>
+<td>MARILL</td>
+<td>Retained wild</td>
+<td>Route117 — Surf</td>
+<td>20-30</td>
+<td>60%</td>
+<td>Waterproof fur enables fast swimming in freshwater channels and pools.</td>
+<td>Silver: normal wild: Mount Mortar 1F Outside</td>
+</tr>
+<tr>
+<td>184</td>
+<td>AZUMARILL</td>
+<td>Evolve</td>
+<td>MARILL: Native evolution from MARILL, method 4, parameter 18.</td>
+<td>-</td>
+<td>-</td>
+<td>It spends almost all day in water and uses aquatic camouflage, favoring secluded pools.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of MARILL.</td>
+</tr>
+<tr>
+<td>185</td>
+<td>SUDOWOODO</td>
+<td>Native encounter</td>
+<td>Battle Frontier Outside East</td>
+<td>-</td>
+<td>-</td>
+<td>It disguises itself as a tree, favoring wooded paths rather than bare industrial terrain.</td>
+<td>Silver: The blocking Sudowoodo on Route 36 is a scripted encounter.</td>
+</tr>
+<tr>
+<td>186</td>
+<td>POLITOED</td>
+<td>Evolve offline</td>
+<td>POLIWHIRL: Level up at level 1 or higher while holding item 187; item is consumed only on successful evolution.</td>
+<td>-</td>
+<td>-</td>
+<td>Its dominance display belongs among frogs at calm, rain-fed freshwater pools.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of POLIWHIRL.</td>
+</tr>
+<tr>
+<td>187</td>
+<td>HOPPIP</td>
+<td>New wild</td>
+<td>Route118 — Grass/cave</td>
+<td>24-29</td>
+<td>1%</td>
+<td>It drifts on the wind and links leaves before gales, favoring breezy open grass.</td>
+<td>Silver: normal wild: Route 13, Route 14</td>
+</tr>
+<tr>
+<td>188</td>
+<td>SKIPLOOM</td>
+<td>New wild</td>
+<td>Route123 — Grass/cave</td>
+<td>30-36</td>
+<td>5%</td>
+<td>Its flower opens only in warm air, fitting sunny fields and gardens.</td>
+<td>Silver: normal wild: Route 14</td>
+</tr>
+<tr>
+<td>189</td>
+<td>JUMPLUFF</td>
+<td>Evolve</td>
+<td>SKIPLOOM: Native evolution from SKIPLOOM, method 4, parameter 27.</td>
+<td>-</td>
+<td>-</td>
+<td>It crosses seas on warm winds and lands in cold air, favoring coastal grassland.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of SKIPLOOM.</td>
+</tr>
+<tr>
+<td>190</td>
+<td>AIPOM</td>
+<td>Retained wild</td>
+<td>Safari Zone Southeast — Grass/cave</td>
+<td>34</td>
+<td>10%</td>
+<td>Its dexterous tail supports a tree-dwelling lifestyle in large forest canopies.</td>
+<td>Silver: normal wild: Route 29, Route 30</td>
+</tr>
+<tr>
+<td>191</td>
+<td>SUNKERN</td>
+<td>Retained wild</td>
+<td>Safari Zone Southeast — Grass/cave</td>
+<td>33</td>
+<td>20%</td>
+<td>It conserves nutrients and drinks morning dew, fitting sheltered sunny garden beds.</td>
+<td>Silver: normal wild: National Park, Route 24</td>
+</tr>
+<tr>
+<td>192</td>
+<td>SUNFLORA</td>
+<td>Evolve</td>
+<td>SUNKERN: Native evolution from SUNKERN, method 7, parameter 93.</td>
+<td>-</td>
+<td>-</td>
+<td>It converts sunlight to food and becomes inactive at sunset, favoring open sunny gardens.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of SUNKERN.</td>
+</tr>
+<tr>
+<td>193</td>
+<td>YANMA</td>
+<td>New wild</td>
+<td>Route117 — Grass/cave</td>
+<td>26-32</td>
+<td>10%</td>
+<td>Its agile flight and broad vision suit insect hunting beside vegetated ponds.</td>
+<td>Silver: normal wild: Route 35</td>
+</tr>
+<tr>
+<td>194</td>
+<td>WOOPER</td>
+<td>Retained wild</td>
+<td>Safari Zone Southeast — Surf</td>
+<td>25-30</td>
+<td>60%</td>
+<td>It lives in water but forages on muddy land, fitting marsh pools and their banks.</td>
+<td>Silver: normal wild: Route 32, Ruins Of Alph Outside</td>
+</tr>
+<tr>
+<td>195</td>
+<td>QUAGSIRE</td>
+<td>Retained wild</td>
+<td>Safari Zone Southeast — Surf</td>
+<td>35-40</td>
+<td>1%</td>
+<td>It waits motionless underwater with an open mouth, favoring slow rivers and ponds.</td>
+<td>Silver: normal wild: Route 10 North, Route 12</td>
+</tr>
+<tr>
+<td>196</td>
+<td>ESPEON</td>
+<td>Evolve</td>
+<td>EEVEE: Native evolution from EEVEE, method 2, parameter 0.</td>
+<td>-</td>
+<td>-</td>
+<td>Its protective loyalty suggests quiet land near human routes rather than an elemental hazard.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of EEVEE.</td>
+</tr>
+<tr>
+<td>197</td>
+<td>UMBREON</td>
+<td>Evolve</td>
+<td>EEVEE: Native evolution from EEVEE, method 3, parameter 0.</td>
+<td>-</td>
+<td>-</td>
+<td>Moon-triggered evolution and dark ambush behavior suit shaded woodland.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of EEVEE.</td>
+</tr>
+<tr>
+<td>198</td>
+<td>MURKROW</td>
+<td>New wild</td>
+<td>Mt. Pyre Exterior — Grass/cave</td>
+<td>30-36</td>
+<td>5%</td>
+<td>It hoards glittering objects and carries an ominous reputation, fitting wooded graveyard approaches.</td>
+<td>Silver: normal wild: Route 16, Route 7</td>
+</tr>
+<tr>
+<td>199</td>
+<td>SLOWKING</td>
+<td>Evolve offline</td>
+<td>SLOWPOKE: Level up at level 1 or higher while holding item 187; item is consumed only on successful evolution.</td>
+<td>-</td>
+<td>-</td>
+<td>It studies quietly with Shellder on its head, favoring sheltered cave pools.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of SLOWPOKE.</td>
+</tr>
+<tr>
+<td>200</td>
+<td>MISDREAVUS</td>
+<td>New wild</td>
+<td>Mt. Pyre 4F — Grass/cave</td>
+<td>30-38</td>
+<td>5%</td>
+<td>It feeds on fear generated by eerie crying, fitting the upper floors of a burial tower.</td>
+<td>Silver: normal wild: Silver Cave Item Rooms, Silver Cave Room 2</td>
+</tr>
+<tr>
+<td>201</td>
+<td>UNOWN</td>
+<td>New wild</td>
+<td>Altering Cave — Grass/cave</td>
+<td>25-35</td>
+<td>5%</td>
+<td>Its body resembles ancient writing, fitting a secluded mystery cave or archaeological chamber.</td>
+<td>Silver: normal wild: Ruins Of Alph Inner Chamber</td>
+</tr>
+<tr>
+<td>202</td>
+<td>WOBBUFFET</td>
+<td>Retained wild</td>
+<td>Safari Zone South — Grass/cave</td>
+<td>27</td>
+<td>5%</td>
+<td>It makes a cave lair and waits for night, favoring quiet shaded caverns.</td>
+<td>Silver: normal wild: Dark Cave Blackthorn Entrance</td>
+</tr>
+<tr>
+<td>203</td>
+<td>GIRAFARIG</td>
+<td>Retained wild</td>
+<td>Safari Zone South — Grass/cave</td>
+<td>25</td>
+<td>10%</td>
+<td>It browses grass and young shoots, making open reserve woodland an appropriate grazing site.</td>
+<td>Silver: normal wild: Route 43</td>
+</tr>
+<tr>
+<td>204</td>
+<td>PINECO</td>
+<td>Retained wild</td>
+<td>Safari Zone Northeast — Grass/cave</td>
+<td>34</td>
+<td>5%</td>
+<td>It hangs from branches waiting for prey, favoring trees along forest paths.</td>
+<td>Silver: normal wild: Azalea Town, Ilex Forest</td>
+</tr>
+<tr>
+<td>205</td>
+<td>FORRETRESS</td>
+<td>Evolve</td>
+<td>PINECO: Native evolution from PINECO, method 4, parameter 31.</td>
+<td>-</td>
+<td>-</td>
+<td>Its armored shell opens briefly to catch prey, fitting the tree habitats of its Pineco family.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of PINECO.</td>
+</tr>
+<tr>
+<td>206</td>
+<td>DUNSPARCE</td>
+<td>New wild</td>
+<td>Desert Underpass — Grass/cave</td>
+<td>28-34</td>
+<td>4%</td>
+<td>It builds intricate underground nests with a drilling tail, favoring soft subterranean ground.</td>
+<td>Silver: normal wild: Dark Cave Violet Entrance</td>
+</tr>
+<tr>
+<td>207</td>
+<td>GLIGAR</td>
+<td>Retained wild</td>
+<td>Safari Zone Southeast — Grass/cave</td>
+<td>37</td>
+<td>4%</td>
+<td>Silent gliding and grasping claws favor rocky cliffs with steep takeoff ledges.</td>
+<td>Silver: Absent from Silver normal encounters, but naturally wild in original Gold. Normal-wild Gold exception.</td>
+</tr>
+<tr>
+<td>208</td>
+<td>STEELIX</td>
+<td>Evolve offline</td>
+<td>ONIX: Level up at level 1 or higher while holding item 199; item is consumed only on successful evolution.</td>
+<td>-</td>
+<td>-</td>
+<td>It digs far below Onix toward deep rock, favoring the deepest accessible caves.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of ONIX.</td>
+</tr>
+<tr>
+<td>209</td>
+<td>SNUBBULL</td>
+<td>Retained wild</td>
+<td>Safari Zone Southeast — Grass/cave</td>
+<td>34</td>
+<td>5%</td>
+<td>Its threatening face hides a timid temperament, fitting settled route grass and garden edges.</td>
+<td>Silver: normal wild: Route 38</td>
+</tr>
+<tr>
+<td>210</td>
+<td>GRANBULL</td>
+<td>Evolve</td>
+<td>SNUBBULL: Native evolution from SNUBBULL, method 4, parameter 23.</td>
+<td>-</td>
+<td>-</td>
+<td>Its heavy jaw and reluctance to attack suit a larger but generally quiet route animal.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of SNUBBULL.</td>
+</tr>
+<tr>
+<td>211</td>
+<td>QWILFISH</td>
+<td>New wild</td>
+<td>Route106 — Surf</td>
+<td>28-35</td>
+<td>5%</td>
+<td>Its water-driven quills and awkward swimming fit protected coastal water rather than rapids.</td>
+<td>Silver: normal wild: Route 32</td>
+</tr>
+<tr>
+<td>212</td>
+<td>SCIZOR</td>
+<td>Evolve offline</td>
+<td>SCYTHER: Level up at level 1 or higher while holding item 199; item is consumed only on successful evolution.</td>
+<td>-</td>
+<td>-</td>
+<td>Its armored body and cooling wings fit the same wooded hunting grounds as Scyther.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of SCYTHER.</td>
+</tr>
+<tr>
+<td>213</td>
+<td>SHUCKLE</td>
+<td>Retained wild</td>
+<td>Safari Zone Northeast — Rock Smash</td>
+<td>25-30</td>
+<td>60%</td>
+<td>It shelters under rocks and ferments stored berries, favoring smashable rock habitats.</td>
+<td>Silver: normal wild: Cianwood City, Dark Cave Violet Entrance</td>
+</tr>
+<tr>
+<td>214</td>
+<td>HERACROSS</td>
+<td>Retained wild</td>
+<td>Safari Zone North — Grass/cave</td>
+<td>27</td>
+<td>4%</td>
+<td>It gathers forest sap and uses a powerful horn, favoring mature tree cover.</td>
+<td>Silver: normal wild: Route 29, Route 30</td>
+</tr>
+<tr>
+<td>215</td>
+<td>SNEASEL</td>
+<td>New wild</td>
+<td>Shoal Cave Low Tide Ice Room — Grass/cave</td>
+<td>32-38</td>
+<td>4%</td>
+<td>It climbs trees and steals eggs; its original Ice Path encounters favor cold cavern margins.</td>
+<td>Silver: normal wild: Route 28, Silver Cave Outside</td>
+</tr>
+<tr>
+<td>216</td>
+<td>TEDDIURSA</td>
+<td>Retained wild</td>
+<td>Safari Zone Northeast — Grass/cave</td>
+<td>34</td>
+<td>20%</td>
+<td>It blends fruit and pollen into honey, favoring woodland beside berry-bearing routes.</td>
+<td>Silver: Absent from Silver normal encounters, but naturally wild in original Gold. Normal-wild Gold exception.</td>
+</tr>
+<tr>
+<td>217</td>
+<td>URSARING</td>
+<td>New wild</td>
+<td>Petalburg Woods — Grass/cave</td>
+<td>38-45</td>
+<td>1%</td>
+<td>It forages among forest streams and tall trees, matching mature riverside woodland.</td>
+<td>Silver: Absent from Silver normal encounters, but naturally wild in original Gold. Normal-wild Gold exception.</td>
+</tr>
+<tr>
+<td>218</td>
+<td>SLUGMA</td>
+<td>Retained wild</td>
+<td>Fiery Path — Grass/cave</td>
+<td>15</td>
+<td>10%</td>
+<td>It must stay near magma to keep from hardening, so active volcanic areas are essential.</td>
+<td>Silver: normal wild: Route 16, Route 17</td>
+</tr>
+<tr>
+<td>219</td>
+<td>MAGCARGO</td>
+<td>Evolve</td>
+<td>SLUGMA: Native evolution from SLUGMA, method 4, parameter 38.</td>
+<td>-</td>
+<td>-</td>
+<td>Its hardened magma shell and volcanic history fit chambers close to Mt. Chimney's heat.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of SLUGMA.</td>
+</tr>
+<tr>
+<td>220</td>
+<td>SWINUB</td>
+<td>New wild</td>
+<td>Shoal Cave Low Tide Ice Room — Grass/cave</td>
+<td>28-34</td>
+<td>1%</td>
+<td>It roots through ground for fungi and sometimes finds hot springs; its original Ice Path home is cold.</td>
+<td>Silver: normal wild: Ice Path 1F, Ice Path B1F</td>
+</tr>
+<tr>
+<td>221</td>
+<td>PILOSWINE</td>
+<td>Evolve</td>
+<td>SWINUB: Native evolution from SWINUB, method 4, parameter 33.</td>
+<td>-</td>
+<td>-</td>
+<td>Thick hair and tusks for digging under ice demand the coldest available cave habitat.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of SWINUB.</td>
+</tr>
+<tr>
+<td>222</td>
+<td>CORSOLA</td>
+<td>Retained wild</td>
+<td>Route128 — Super Rod</td>
+<td>30-35</td>
+<td>15%</td>
+<td>It needs clean warm southern seas, fitting tropical coral shallows away from industrial pollution.</td>
+<td>Silver: normal wild: Cherrygrove City, Cianwood City</td>
+</tr>
+<tr>
+<td>223</td>
+<td>REMORAID</td>
+<td>Retained wild</td>
+<td>Safari Zone Southeast — Good Rod</td>
+<td>30-35</td>
+<td>20%</td>
+<td>It shoots flying prey and migrates down rivers before evolving, favoring river-mouth fishing.</td>
+<td>Silver: normal wild: Route 44</td>
+</tr>
+<tr>
+<td>224</td>
+<td>OCTILLERY</td>
+<td>Retained wild</td>
+<td>Safari Zone Southeast — Super Rod</td>
+<td>35-40</td>
+<td>1%</td>
+<td>Suction-cup ambushes and ink escapes suit sheltered coastal water and shipwreck surroundings.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of REMORAID.</td>
+</tr>
+<tr>
+<td>225</td>
+<td>DELIBIRD</td>
+<td>New wild</td>
+<td>Shoal Cave Low Tide Ice Room — Grass/cave</td>
+<td>28-35</td>
+<td>1%</td>
+<td>Its bundled food aids mountain travelers, fitting the coldest cave passage accessible in Hoenn.</td>
+<td>Silver: normal wild: Ice Path 1F, Ice Path B1F</td>
+</tr>
+<tr>
+<td>226</td>
+<td>MANTINE</td>
+<td>New wild</td>
+<td>Route107 — Surf</td>
+<td>32-40</td>
+<td>5%</td>
+<td>It glides above sunny waves with attached Remoraid, matching open tropical seas.</td>
+<td>Silver: Absent from Silver normal encounters, but naturally wild in original Gold. Normal-wild Gold exception.</td>
+</tr>
+<tr>
+<td>227</td>
+<td>SKARMORY</td>
+<td>Retained wild</td>
+<td>Route113 — Grass/cave</td>
+<td>16</td>
+<td>4%</td>
+<td>Its hard metallic wings suit exposed mountain air and rocky highland routes.</td>
+<td>Silver: normal wild: Route 45</td>
+</tr>
+<tr>
+<td>228</td>
+<td>HOUNDOUR</td>
+<td>Retained wild</td>
+<td>Safari Zone Northeast — Grass/cave</td>
+<td>36</td>
+<td>4%</td>
+<td>It coordinates pack hunts using different cries, fitting grass outside towns like its original Route 7.</td>
+<td>Silver: normal wild: Route 7</td>
+</tr>
+<tr>
+<td>229</td>
+<td>HOUNDOOM</td>
+<td>Evolve</td>
+<td>HOUNDOUR: Native evolution from HOUNDOUR, method 4, parameter 24.</td>
+<td>-</td>
+<td>-</td>
+<td>Fighting establishes leadership in its pack, fitting the same broad hunting ranges as Houndour.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of HOUNDOUR.</td>
+</tr>
+<tr>
+<td>230</td>
+<td>KINGDRA</td>
+<td>Evolve offline</td>
+<td>SEADRA: Level up at level 1 or higher while holding item 201; item is consumed only on successful evolution.</td>
+<td>-</td>
+<td>-</td>
+<td>It sleeps on the deep seafloor and creates dangerous whirlpools when surfacing.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of SEADRA.</td>
+</tr>
+<tr>
+<td>231</td>
+<td>PHANPY</td>
+<td>Retained wild</td>
+<td>Safari Zone North — Grass/cave</td>
+<td>27</td>
+<td>20%</td>
+<td>It fans itself in heat and is already strong when young, fitting warm rocky grazing country.</td>
+<td>Silver: normal wild: Route 45</td>
+</tr>
+<tr>
+<td>232</td>
+<td>DONPHAN</td>
+<td>New wild</td>
+<td>Safari Zone Northeast — Grass/cave</td>
+<td>36-43</td>
+<td>1%</td>
+<td>Its tough hide and great hauling strength suit rugged open terrain and reserve trails.</td>
+<td>Silver: normal wild: Route 28, Silver Cave Item Rooms</td>
+</tr>
+<tr>
+<td>233</td>
+<td>PORYGON2</td>
+<td>Evolve offline</td>
+<td>PORYGON: Level up at level 1 or higher while holding item 218; item is consumed only on successful evolution.</td>
+<td>-</td>
+<td>-</td>
+<td>Human-built artificial intelligence belongs near abandoned electrical infrastructure.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of PORYGON.</td>
+</tr>
+<tr>
+<td>234</td>
+<td>STANTLER</td>
+<td>Retained wild</td>
+<td>Safari Zone Southeast — Grass/cave</td>
+<td>36</td>
+<td>4%</td>
+<td>Its valuable antlers nearly led to extinction, favoring protected wooded reserve habitat.</td>
+<td>Silver: normal wild: Route 36, Route 37</td>
+</tr>
+<tr>
+<td>235</td>
+<td>SMEARGLE</td>
+<td>Retained wild</td>
+<td>Artisan Cave 1F — Grass/cave</td>
+<td>40</td>
+<td>20%</td>
+<td>It marks territory with tail pigments, fitting the established Artisan Cave colony or a mystery cave.</td>
+<td>Silver: normal wild: Ruins Of Alph Outside</td>
+</tr>
+<tr>
+<td>236</td>
+<td>TYROGUE</td>
+<td>New wild</td>
+<td>Granite Cave Stevens Room — Grass/cave</td>
+<td>20-24</td>
+<td>5%</td>
+<td>Daily training is essential to it, fitting caves used by strong human and Pokemon trainers.</td>
+<td>Silver: The Karate King gives Tyrogue in Mt. Mortar B1F; no normal Silver wild slot.</td>
+</tr>
+<tr>
+<td>237</td>
+<td>HITMONTOP</td>
+<td>Evolve</td>
+<td>TYROGUE: Native evolution from TYROGUE, method 9, parameter 20.</td>
+<td>-</td>
+<td>-</td>
+<td>Spinning kicks mix defense and offense, suggesting broad rocky training floors.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of TYROGUE.</td>
+</tr>
+<tr>
+<td>238</td>
+<td>SMOOCHUM</td>
+<td>New wild</td>
+<td>Shoal Cave Low Tide Ice Room — Grass/cave</td>
+<td>20-24</td>
+<td>10%</td>
+<td>It checks its reflection after falling; its cold-adapted Jynx family suggests icy cave pools nearby.</td>
+<td>Silver: In original Silver this baby species is obtained by breeding its family, not by normal wild encounters. Crystal's Odd Egg is not part of this reference.</td>
+</tr>
+<tr>
+<td>239</td>
+<td>ELEKID</td>
+<td>Breed</td>
+<td>ELECTABUZZ, DITTO: Breed ELECTABUZZ with Ditto.</td>
+<td>-</td>
+<td>-</td>
+<td>Metal discharges its stored power, making an old generator facility a natural gathering place.</td>
+<td>Silver: In original Silver this baby species is obtained by breeding its family, not by normal wild encounters. Crystal's Odd Egg is not part of this reference.</td>
+</tr>
+<tr>
+<td>240</td>
+<td>MAGBY</td>
+<td>Breed</td>
+<td>MAGMAR, DITTO: Breed MAGMAR with Ditto.</td>
+<td>-</td>
+<td>-</td>
+<td>The quality of its fire reflects health, fitting the warm habitat of its Magmar relatives.</td>
+<td>Silver: In original Silver this baby species is obtained by breeding its family, not by normal wild encounters. Crystal's Odd Egg is not part of this reference.</td>
+</tr>
+<tr>
+<td>241</td>
+<td>MILTANK</td>
+<td>Retained wild</td>
+<td>Safari Zone Northeast — Grass/cave</td>
+<td>37</td>
+<td>4%</td>
+<td>It produces milk consumed by people, matching grassy pasture near rural settlements.</td>
+<td>Silver: normal wild: Route 38, Route 39</td>
+</tr>
+<tr>
+<td>242</td>
+<td>BLISSEY</td>
+<td>Evolve</td>
+<td>CHANSEY: Native evolution from CHANSEY, method 1, parameter 0.</td>
+<td>-</td>
+<td>-</td>
+<td>It senses sadness and shares a comforting egg, fitting peaceful land near the Day Care.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of CHANSEY.</td>
+</tr>
+<tr>
+<td>243</td>
+<td>RAIKOU</td>
+<td>Visible encounter</td>
+<td>MAP_ROUTE110</td>
+<td>-</td>
+<td>-</td>
+<td>Thunderous roars and lightning speed suit Hoenn's storm-prone wooded highlands.</td>
+<td>Silver: Original Silver initializes Raikou, Entei and Suicune as level-40 roaming Pokemon after their release. They are not ordinary grass-table entries; Crystal's fixed Suicune event is not used.</td>
+</tr>
+<tr>
+<td>244</td>
+<td>ENTEI</td>
+<td>Visible encounter</td>
+<td>MAP_MAGMA_HIDEOUT_4F</td>
+<td>-</td>
+<td>-</td>
+<td>It is associated with volcanic birth and magma, favoring Mt. Chimney's active interior.</td>
+<td>Silver: Original Silver initializes Raikou, Entei and Suicune as level-40 roaming Pokemon after their release. They are not ordinary grass-table entries; Crystal's fixed Suicune event is not used.</td>
+</tr>
+<tr>
+<td>245</td>
+<td>SUICUNE</td>
+<td>Visible encounter</td>
+<td>MAP_ROUTE119</td>
+<td>-</td>
+<td>-</td>
+<td>Its power purifies dirty water and represents a pure spring, favoring clean rain-fed rivers.</td>
+<td>Silver: Original Silver initializes Raikou, Entei and Suicune as level-40 roaming Pokemon after their release. They are not ordinary grass-table entries; Crystal's fixed Suicune event is not used.</td>
+</tr>
+<tr>
+<td>246</td>
+<td>LARVITAR</td>
+<td>New wild</td>
+<td>Desert Underpass — Grass/cave</td>
+<td>30-38</td>
+<td>5%</td>
+<td>Born deep underground, it eats soil to reach the surface, fitting remote subterranean passages.</td>
+<td>Silver: normal wild: Silver Cave Item Rooms, Silver Cave Room 1</td>
+</tr>
+<tr>
+<td>247</td>
+<td>PUPITAR</td>
+<td>Evolve</td>
+<td>LARVITAR: Native evolution from LARVITAR, method 4, parameter 30.</td>
+<td>-</td>
+<td>-</td>
+<td>Its steel-resistant shell and gas propulsion suit remote deep-rock chambers.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of LARVITAR.</td>
+</tr>
+<tr>
+<td>248</td>
+<td>TYRANITAR</td>
+<td>Evolve</td>
+<td>PUPITAR: Native evolution from PUPITAR, method 4, parameter 55.</td>
+<td>-</td>
+<td>-</td>
+<td>It breaks mountains to build nests and seeks powerful rivals, favoring isolated endgame caves.</td>
+<td>Silver: Not normally wild in original Silver; obtained by evolution of PUPITAR.</td>
+</tr>
+<tr>
+<td>249</td>
+<td>LUGIA</td>
+<td>Ticket encounter</td>
+<td>Navel Rock Bottom</td>
+<td>-</td>
+<td>-</td>
+<td>Its wingbeats are devastating, so it hides deep beneath the sea in an isolated cavern.</td>
+<td>Silver: Silver's Lugia is a scripted level-40 battle in Whirl Islands with the Silver Wing.</td>
+</tr>
+<tr>
+<td>250</td>
+<td>HO-OH</td>
+<td>Ticket encounter</td>
+<td>Navel Rock Top</td>
+<td>-</td>
+<td>-</td>
+<td>Its rainbow-colored feathers and association with joy suggest a secluded high tower roost.</td>
+<td>Silver: Silver's Ho-Oh is a scripted level-70 battle on Tin Tower roof with the Rainbow Wing.</td>
+</tr>
+<tr>
+<td>251</td>
+<td>CELEBI</td>
+<td>Visible encounter</td>
+<td>MAP_PETALBURG_WOODS</td>
+<td>-</td>
+<td>-</td>
+<td>A time-traveling guardian tied to healthy forests belongs among old, flourishing trees.</td>
+<td>Silver: Original Silver has no normal Celebi encounter. The playable GS Ball forest event belongs to Crystal, not Silver.</td>
+</tr>
+<tr>
+<td>252</td>
+<td>TREECKO</td>
+<td>New wild</td>
+<td>Petalburg Woods — Grass/cave</td>
+<td>20-24</td>
+<td>5%</td>
+<td>It nests in giant trees and guards its forest territory, favoring mature woodland.</td>
+<td>Hoenn starter gifted from Birch's bag during Route 101's rescue; not originally wild.</td>
+</tr>
+<tr>
+<td>253</td>
+<td>GROVYLE</td>
+<td>Evolve</td>
+<td>TREECKO: Native evolution from TREECKO, method 4, parameter 16.</td>
+<td>-</td>
+<td>-</td>
+<td>Its leaf-covered body hides it in thick forest undergrowth.</td>
+<td>Evolution of Treecko at level 16; the original family begins with Birch's Route 101 starter gift.</td>
+</tr>
+<tr>
+<td>254</td>
+<td>SCEPTILE</td>
+<td>Evolve</td>
+<td>GROVYLE: Native evolution from GROVYLE, method 4, parameter 36.</td>
+<td>-</td>
+<td>-</td>
+<td>It tends jungle trees and basks in sunlight, fitting warm dense woodland.</td>
+<td>Evolution of Grovyle at level 36; the original family begins with Birch's starter gift.</td>
+</tr>
+<tr>
+<td>255</td>
+<td>TORCHIC</td>
+<td>New wild</td>
+<td>Route112 — Grass/cave</td>
+<td>20-24</td>
+<td>4%</td>
+<td>It dislikes darkness and defends itself with stomach flames, favoring sunny warm foothills.</td>
+<td>Hoenn starter gifted from Birch's bag during Route 101's rescue; not originally wild.</td>
+</tr>
+<tr>
+<td>256</td>
+<td>COMBUSKEN</td>
+<td>Evolve</td>
+<td>TORCHIC: Native evolution from TORCHIC, method 4, parameter 16.</td>
+<td>-</td>
+<td>-</td>
+<td>Its relentless rapid kicks suggest active training on broad rugged slopes.</td>
+<td>Evolution of Torchic at level 16; the original family begins with Birch's starter gift.</td>
+</tr>
+<tr>
+<td>257</td>
+<td>BLAZIKEN</td>
+<td>Evolve</td>
+<td>COMBUSKEN: Native evolution from COMBUSKEN, method 4, parameter 36.</td>
+<td>-</td>
+<td>-</td>
+<td>Its punches, kicks and renewing feathers fit exposed rocky training grounds.</td>
+<td>Evolution of Combusken at level 36; the original family begins with Birch's starter gift.</td>
+</tr>
+<tr>
+<td>258</td>
+<td>MUDKIP</td>
+<td>New wild</td>
+<td>Route119 — Surf</td>
+<td>20-24</td>
+<td>5%</td>
+<td>It buries itself in shoreline soil to sleep, favoring muddy freshwater margins.</td>
+<td>Hoenn starter gifted from Birch's bag during Route 101's rescue; not originally wild.</td>
+</tr>
+<tr>
+<td>259</td>
+<td>MARSHTOMP</td>
+<td>Evolve</td>
+<td>MUDKIP: Native evolution from MUDKIP, method 4, parameter 16.</td>
+<td>-</td>
+<td>-</td>
+<td>It needs moist skin and replenishes it by playing in mud, favoring marshy riverbanks.</td>
+<td>Evolution of Mudkip at level 16; the original family begins with Birch's starter gift.</td>
+</tr>
+<tr>
+<td>260</td>
+<td>SWAMPERT</td>
+<td>Evolve</td>
+<td>MARSHTOMP: Native evolution from MARSHTOMP, method 4, parameter 36.</td>
+<td>-</td>
+<td>-</td>
+<td>It fortifies seaside nests with boulders before storms, fitting rocky river mouths and coasts.</td>
+<td>Evolution of Marshtomp at level 36; the original family begins with Birch's starter gift.</td>
+</tr>
+<tr>
+<td>261</td>
+<td>POOCHYENA</td>
+<td>Retained wild</td>
+<td>Route 101 — Grass/cave; Route 102 — Grass/cave; Route 103 — Grass/cave; additional native locations</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>262</td>
+<td>MIGHTYENA</td>
+<td>Retained wild</td>
+<td>Route 120 — Grass/cave; Route 121 — Grass/cave; Route 123 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>263</td>
+<td>ZIGZAGOON</td>
+<td>Retained wild</td>
+<td>Route 101 — Grass/cave; Route 102 — Grass/cave; Route 103 — Grass/cave; additional native locations</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>264</td>
+<td>LINOONE</td>
+<td>Retained wild</td>
+<td>Route 118 — Grass/cave; Route 119 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>265</td>
+<td>WURMPLE</td>
+<td>Retained wild</td>
+<td>Route 101 — Grass/cave; Route 102 — Grass/cave; Route 104 — Grass/cave; additional native locations</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>266</td>
+<td>SILCOON</td>
+<td>Retained wild</td>
+<td>Petalburg Woods — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>267</td>
+<td>BEAUTIFLY</td>
+<td>Evolve</td>
+<td>Evolve SILCOON at level 10</td>
+<td>10</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>268</td>
+<td>CASCOON</td>
+<td>Retained wild</td>
+<td>Petalburg Woods — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>269</td>
+<td>DUSTOX</td>
+<td>Evolve</td>
+<td>Evolve CASCOON at level 10</td>
+<td>10</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>270</td>
+<td>LOTAD</td>
+<td>Retained wild</td>
+<td>Route 102 — Grass/cave; Route 114 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>271</td>
+<td>LOMBRE</td>
+<td>Retained wild</td>
+<td>Route 114 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>272</td>
+<td>LUDICOLO</td>
+<td>Evolve</td>
+<td>Native evolution from LOMBRE, method 7, parameter 97.</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>273</td>
+<td>SEEDOT</td>
+<td>Retained wild</td>
+<td>Route 102 — Grass/cave; Route 117 — Grass/cave; Route 120 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>274</td>
+<td>NUZLEAF</td>
+<td>Retained wild</td>
+<td>Route 114 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>275</td>
+<td>SHIFTRY</td>
+<td>Evolve</td>
+<td>Native evolution from NUZLEAF, method 7, parameter 98.</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>276</td>
+<td>TAILLOW</td>
+<td>Retained wild</td>
+<td>Route 104 — Grass/cave; Route 116 — Grass/cave; Petalburg Woods — Grass/cave; additional native locations</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>277</td>
+<td>SWELLOW</td>
+<td>Retained wild</td>
+<td>Route 115 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>278</td>
+<td>WINGULL</td>
+<td>Retained wild</td>
+<td>Route 103 — Grass/cave; Route 103 — Surf; Route 104 — Grass/cave; additional native locations</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>279</td>
+<td>PELIPPER</td>
+<td>Retained wild</td>
+<td>Route 103 — Surf; Route 104 — Surf; Route 105 — Surf; additional native locations</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>280</td>
+<td>RALTS</td>
+<td>Retained wild</td>
+<td>Route 102 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>281</td>
+<td>KIRLIA</td>
+<td>Evolve</td>
+<td>Evolve RALTS at level 20</td>
+<td>20</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>282</td>
+<td>GARDEVOIR</td>
+<td>Evolve</td>
+<td>Evolve KIRLIA at level 30</td>
+<td>30</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>283</td>
+<td>SURSKIT</td>
+<td>Retained wild</td>
+<td>Route 102 — Grass/cave; Route 102 — Surf; Route 111 — Surf; additional native locations</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>284</td>
+<td>MASQUERAIN</td>
+<td>Evolve</td>
+<td>Evolve SURSKIT at level 22</td>
+<td>22</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>285</td>
+<td>SHROOMISH</td>
+<td>Retained wild</td>
+<td>Petalburg Woods — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>286</td>
+<td>BRELOOM</td>
+<td>Evolve</td>
+<td>Evolve SHROOMISH at level 23</td>
+<td>23</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>287</td>
+<td>SLAKOTH</td>
+<td>Retained wild</td>
+<td>Petalburg Woods — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>288</td>
+<td>VIGOROTH</td>
+<td>Evolve</td>
+<td>Evolve SLAKOTH at level 18</td>
+<td>18</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>289</td>
+<td>SLAKING</td>
+<td>Evolve</td>
+<td>Evolve VIGOROTH at level 36</td>
+<td>36</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>290</td>
+<td>NINCADA</td>
+<td>Retained wild</td>
+<td>Route 116 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>291</td>
+<td>NINJASK</td>
+<td>Evolve</td>
+<td>Evolve NINCADA at level 20</td>
+<td>20</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>292</td>
+<td>SHEDINJA</td>
+<td>Shedinja Byproduct</td>
+<td>Evolve Nincada At Level 20 With One Spare Party Slot And An Ordinary Poke Ball; Receive Shedinja Alongside Ninjask. — Evolve Nincada at level 20 with one spare party slot and an ordinary Poke Ball; receive Shedinja alongside Ninjask.</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>293</td>
+<td>WHISMUR</td>
+<td>Retained wild</td>
+<td>Route 116 — Grass/cave; Rusturf Tunnel — Grass/cave; Victory Road 1F — Grass/cave; additional native locations</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>294</td>
+<td>LOUDRED</td>
+<td>Retained wild</td>
+<td>Victory Road 1F — Grass/cave; Desert Underpass — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>295</td>
+<td>EXPLOUD</td>
+<td>Evolve</td>
+<td>Evolve LOUDRED at level 40</td>
+<td>40</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>296</td>
+<td>MAKUHITA</td>
+<td>Retained wild</td>
+<td>Granite Cave 1F — Grass/cave; Granite Cave B1F — Grass/cave; Victory Road 1F — Grass/cave; additional native locations</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>297</td>
+<td>HARIYAMA</td>
+<td>Retained wild</td>
+<td>Victory Road 1F — Grass/cave; Victory Road B1F — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>298</td>
+<td>AZURILL</td>
+<td>Breed</td>
+<td>Breed Species 183 With Ditto Holding Incense 220. — Breed species 183 with Ditto holding incense 220.</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>299</td>
+<td>NOSEPASS</td>
+<td>Retained wild</td>
+<td>Granite Cave B2F — Rock Smash</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>300</td>
+<td>SKITTY</td>
+<td>Retained wild</td>
+<td>Route 116 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>301</td>
+<td>DELCATTY</td>
+<td>Evolve</td>
+<td>Native evolution from SKITTY, method 7, parameter 94.</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>302</td>
+<td>SABLEYE</td>
+<td>Retained wild</td>
+<td>Granite Cave B1F — Grass/cave; Granite Cave B2F — Grass/cave; Victory Road B2F — Grass/cave; additional native locations</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>303</td>
+<td>MAWILE</td>
+<td>Retained wild</td>
+<td>Victory Road B1F — Grass/cave; Victory Road B2F — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>304</td>
+<td>ARON</td>
+<td>Retained wild</td>
+<td>Granite Cave B1F — Grass/cave; Victory Road 1F — Grass/cave; Granite Cave B2F — Grass/cave; additional native locations</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>305</td>
+<td>LAIRON</td>
+<td>Retained wild</td>
+<td>Victory Road 1F — Grass/cave; Victory Road B1F — Grass/cave; Victory Road B2F — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>306</td>
+<td>AGGRON</td>
+<td>Evolve</td>
+<td>Evolve LAIRON at level 42</td>
+<td>42</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>307</td>
+<td>MEDITITE</td>
+<td>Retained wild</td>
+<td>Mt Pyre Exterior — Grass/cave; Victory Road B1F — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>308</td>
+<td>MEDICHAM</td>
+<td>Retained wild</td>
+<td>Victory Road B1F — Grass/cave; Victory Road B2F — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>309</td>
+<td>ELECTRIKE</td>
+<td>Retained wild</td>
+<td>Route 110 — Grass/cave; Route 118 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>310</td>
+<td>MANECTRIC</td>
+<td>Retained wild</td>
+<td>Route 118 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>311</td>
+<td>PLUSLE</td>
+<td>Retained wild</td>
+<td>Route 110 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>312</td>
+<td>MINUN</td>
+<td>Retained wild</td>
+<td>Route 110 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>313</td>
+<td>VOLBEAT</td>
+<td>Retained wild</td>
+<td>Route 117 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>314</td>
+<td>ILLUMISE</td>
+<td>Retained wild</td>
+<td>Route 117 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>315</td>
+<td>ROSELIA</td>
+<td>Retained wild</td>
+<td>Route 117 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>316</td>
+<td>GULPIN</td>
+<td>Retained wild</td>
+<td>Route 110 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>317</td>
+<td>SWALOT</td>
+<td>Evolve</td>
+<td>Evolve GULPIN at level 26</td>
+<td>26</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>318</td>
+<td>CARVANHA</td>
+<td>Retained wild</td>
+<td>Route 118 — Fishing; Route 119 — Fishing</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>319</td>
+<td>SHARPEDO</td>
+<td>Retained wild</td>
+<td>Route 103 — Fishing; Route 118 — Fishing; Route 124 — Fishing; additional native locations</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>320</td>
+<td>WAILMER</td>
+<td>Retained wild</td>
+<td>Route 103 — Fishing; Route 105 — Fishing; Route 110 — Fishing; additional native locations</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>321</td>
+<td>WAILORD</td>
+<td>Retained wild</td>
+<td>Route 129 — Surf</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>322</td>
+<td>NUMEL</td>
+<td>Retained wild</td>
+<td>Route 112 — Grass/cave; Fiery Path — Grass/cave; Jagged Pass — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>323</td>
+<td>CAMERUPT</td>
+<td>Evolve</td>
+<td>Evolve NUMEL at level 33</td>
+<td>33</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>324</td>
+<td>TORKOAL</td>
+<td>Retained wild</td>
+<td>Fiery Path — Grass/cave; Magma Hideout 1F — Grass/cave; Magma Hideout 2F 1R — Grass/cave; additional native locations</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>325</td>
+<td>SPOINK</td>
+<td>Retained wild</td>
+<td>Jagged Pass — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>326</td>
+<td>GRUMPIG</td>
+<td>Evolve</td>
+<td>Evolve SPOINK at level 32</td>
+<td>32</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>327</td>
+<td>SPINDA</td>
+<td>Retained wild</td>
+<td>Route 113 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>328</td>
+<td>TRAPINCH</td>
+<td>Retained wild</td>
+<td>Route 111 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>329</td>
+<td>VIBRAVA</td>
+<td>Evolve</td>
+<td>Evolve TRAPINCH at level 35</td>
+<td>35</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>330</td>
+<td>FLYGON</td>
+<td>Evolve</td>
+<td>Evolve VIBRAVA at level 45</td>
+<td>45</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>331</td>
+<td>CACNEA</td>
+<td>Retained wild</td>
+<td>Route 111 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>332</td>
+<td>CACTURNE</td>
+<td>Evolve</td>
+<td>Evolve CACNEA at level 32</td>
+<td>32</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>333</td>
+<td>SWABLU</td>
+<td>Retained wild</td>
+<td>Route 114 — Grass/cave; Route 115 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>334</td>
+<td>ALTARIA</td>
+<td>Retained wild</td>
+<td>Sky Pillar 5F — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>335</td>
+<td>ZANGOOSE</td>
+<td>Retained wild</td>
+<td>Route 114 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>336</td>
+<td>SEVIPER</td>
+<td>Retained wild</td>
+<td>Route 114 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>337</td>
+<td>LUNATONE</td>
+<td>Retained wild</td>
+<td>Meteor Falls B1F 2R — Grass/cave; Meteor Falls B1F 2R — Surf; Meteor Falls 1F 1R — Grass/cave; additional native locations</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>338</td>
+<td>SOLROCK</td>
+<td>Retained wild</td>
+<td>Meteor Falls B1F 2R — Grass/cave; Meteor Falls B1F 2R — Surf; Meteor Falls 1F 1R — Grass/cave; additional native locations</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>339</td>
+<td>BARBOACH</td>
+<td>Retained wild</td>
+<td>Route 111 — Fishing; Route 114 — Fishing; Meteor Falls B1F 2R — Fishing; additional native locations</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>340</td>
+<td>WHISCASH</td>
+<td>Retained wild</td>
+<td>Meteor Falls B1F 2R — Fishing; Victory Road B2F — Fishing; Meteor Falls 1F 2R — Fishing; additional native locations</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>341</td>
+<td>CORPHISH</td>
+<td>Retained wild</td>
+<td>Route 102 — Fishing; Route 117 — Fishing; Petalburg City — Fishing</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>342</td>
+<td>CRAWDAUNT</td>
+<td>Evolve</td>
+<td>Evolve CORPHISH at level 30</td>
+<td>30</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>343</td>
+<td>BALTOY</td>
+<td>Retained wild</td>
+<td>Route 111 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>344</td>
+<td>CLAYDOL</td>
+<td>Retained wild</td>
+<td>Sky Pillar 1F — Grass/cave; Sky Pillar 3F — Grass/cave; Sky Pillar 5F — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>345</td>
+<td>LILEEP</td>
+<td>Fossil Revival</td>
+<td>Rustboro Devon Corp 2F — Choose first fossil in Mirage Tower; Desert Underpass grants the opposite fossil after Hall of Fame; BOTH obtainable in one save</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>346</td>
+<td>CRADILY</td>
+<td>Evolve</td>
+<td>Evolve LILEEP at level 40</td>
+<td>40</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>347</td>
+<td>ANORITH</td>
+<td>Fossil Revival</td>
+<td>Rustboro Devon Corp 2F — Choose first fossil in Mirage Tower; Desert Underpass grants the opposite fossil after Hall of Fame; BOTH obtainable in one save</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>348</td>
+<td>ARMALDO</td>
+<td>Evolve</td>
+<td>Evolve ANORITH at level 40</td>
+<td>40</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>349</td>
+<td>FEEBAS</td>
+<td>Special Fishing</td>
+<td>Route 119 Six Randomized Water Tiles — Native CheckFeebas fishing override; not listed in ordinary wild headers</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>350</td>
+<td>MILOTIC</td>
+<td>Beauty Evolution</td>
+<td>Raise Feebas Beauty To 170 With Suitable Dry Pokeblocks, Then Level Up; Repeatable Feebas Allow A Suitable Nature. — Raise Feebas beauty to 170 with suitable Dry Pokeblocks, then level up; repeatable Feebas allow a suitable nature.</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>351</td>
+<td>CASTFORM</td>
+<td>Gift</td>
+<td>Route 119 Weather Institute 2F — Defeat Team Aqua; return with party space if full</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>352</td>
+<td>KECLEON</td>
+<td>Retained wild</td>
+<td>Route 118 — Grass/cave; Route 119 — Grass/cave; Route 120 — Grass/cave; additional native locations</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>353</td>
+<td>SHUPPET</td>
+<td>Retained wild</td>
+<td>Mt Pyre 1F — Grass/cave; Route 121 — Grass/cave; Route 123 — Grass/cave; additional native locations</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>354</td>
+<td>BANETTE</td>
+<td>Retained wild</td>
+<td>Sky Pillar 1F — Grass/cave; Sky Pillar 3F — Grass/cave; Sky Pillar 5F — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>355</td>
+<td>DUSKULL</td>
+<td>Retained wild</td>
+<td>Mt Pyre 4F — Grass/cave; Mt Pyre 5F — Grass/cave; Mt Pyre 6F — Grass/cave; additional native locations</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>356</td>
+<td>DUSCLOPS</td>
+<td>Retained wild</td>
+<td>Sky Pillar 1F — Grass/cave; Sky Pillar 3F — Grass/cave; Sky Pillar 5F — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>357</td>
+<td>TROPIUS</td>
+<td>Retained wild</td>
+<td>Route 119 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>358</td>
+<td>CHIMECHO</td>
+<td>Retained wild</td>
+<td>Mt Pyre Summit — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>359</td>
+<td>ABSOL</td>
+<td>Retained wild</td>
+<td>Route 120 — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>360</td>
+<td>WYNAUT</td>
+<td>Egg</td>
+<td>Lavaridge Town — Accept old woman's Egg and hatch; avoids reliance on Mirage Island</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>361</td>
+<td>SNORUNT</td>
+<td>Retained wild</td>
+<td>Shoal Cave Low Tide Ice Room — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>362</td>
+<td>GLALIE</td>
+<td>Evolve</td>
+<td>Evolve SNORUNT at level 42</td>
+<td>42</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>363</td>
+<td>SPHEAL</td>
+<td>Retained wild</td>
+<td>Shoal Cave Low Tide Stairs Room — Grass/cave; Shoal Cave Low Tide Lower Room — Grass/cave; Shoal Cave Low Tide Inner Room — Grass/cave; additional native locations</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>364</td>
+<td>SEALEO</td>
+<td>Evolve</td>
+<td>Evolve SPHEAL at level 32</td>
+<td>32</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>365</td>
+<td>WALREIN</td>
+<td>Evolve</td>
+<td>Evolve SEALEO at level 44</td>
+<td>44</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>366</td>
+<td>CLAMPERL</td>
+<td>Retained wild</td>
+<td>Underwater Route 126 — Surf; Underwater Route 124 — Surf</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>367</td>
+<td>HUNTAIL</td>
+<td>Offline evolve</td>
+<td>Level up CLAMPERL while holding DeepSeaTooth; consumed only on successful evolution</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>368</td>
+<td>GOREBYSS</td>
+<td>Offline evolve</td>
+<td>Level up CLAMPERL while holding DeepSeaScale; consumed only on successful evolution</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>369</td>
+<td>RELICANTH</td>
+<td>Retained wild</td>
+<td>Underwater Route 126 — Surf; Underwater Route 124 — Surf</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>370</td>
+<td>LUVDISC</td>
+<td>Retained wild</td>
+<td>Route 128 — Fishing; Ever Grande City — Fishing</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>371</td>
+<td>BAGON</td>
+<td>Retained wild</td>
+<td>Meteor Falls B1F 2R — Grass/cave</td>
+<td>Native levels</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>372</td>
+<td>SHELGON</td>
+<td>Evolve</td>
+<td>Evolve BAGON at level 30</td>
+<td>30</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>373</td>
+<td>SALAMENCE</td>
+<td>Evolve</td>
+<td>Evolve SHELGON at level 50</td>
+<td>50</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>374</td>
+<td>BELDUM</td>
+<td>Gift</td>
+<td>Mossdeep Steven House — Hall of Fame</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>375</td>
+<td>METANG</td>
+<td>Evolve</td>
+<td>Evolve BELDUM at level 20</td>
+<td>20</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>376</td>
+<td>METAGROSS</td>
+<td>Evolve</td>
+<td>Evolve METANG at level 45</td>
+<td>45</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>377</td>
+<td>REGIROCK</td>
+<td>Original encounter</td>
+<td>Desert Ruins — Complete Sealed Chamber puzzle using native Relicanth and Wailord</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>378</td>
+<td>REGICE</td>
+<td>Original encounter</td>
+<td>Island Cave — Complete Sealed Chamber puzzle using native Relicanth and Wailord</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>379</td>
+<td>REGISTEEL</td>
+<td>Original encounter</td>
+<td>Ancient Tomb — Complete Sealed Chamber puzzle using native Relicanth and Wailord</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>380</td>
+<td>LATIAS</td>
+<td>Roamer Or Southern Island</td>
+<td>Original Tv Choice And Southern Island Counterpart — Both Lati species are covered by the complementary TV-roamer/Southern-Island choice, not two independently assumed TV choices.</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>381</td>
+<td>LATIOS</td>
+<td>Roamer Or Southern Island</td>
+<td>Original Tv Choice And Southern Island Counterpart — Both Lati species are covered by the complementary TV-roamer/Southern-Island choice, not two independently assumed TV choices.</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>382</td>
+<td>KYOGRE</td>
+<td>Original encounter</td>
+<td>Marine Cave — Hall of Fame; Weather Institute weather report identifies temporary cave</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>383</td>
+<td>GROUDON</td>
+<td>Original encounter</td>
+<td>Terra Cave — Hall of Fame; Weather Institute weather report identifies temporary cave</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>384</td>
+<td>RAYQUAZA</td>
+<td>Original encounter</td>
+<td>Sky Pillar Top — Complete Sootopolis crisis, then return to top</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>385</td>
+<td>JIRACHI</td>
+<td>Visible event</td>
+<td>Meteor Falls Stevens Cave; Hall of Fame + National Dex; see legendary guide</td>
+<td>50</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+<tr>
+<td>386</td>
+<td>DEOXYS</td>
+<td>Ticket event</td>
+<td>Birth Island — AuroraTicket plus event arrival flags; Japanese AuroraTicket never officially distributed</td>
+<td>-</td>
+<td>Native/event rule</td>
+<td>Native Hoenn acquisition path.</td>
+<td>Canonical National Dex order from the PRET reference.</td>
+</tr>
+</tbody>
+</table>
+</main><footer class="wrap site-footer"><p>Emerald Japanese Trainer · Initial public beta · Patch-only distribution</p><div><a href="../credits.html">Credits & licensing</a><a href="../verification.html">Verification</a></div></footer></body></html>

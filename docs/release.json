@@ -1,0 +1,190 @@
+{
+  "project": "Emerald Japanese Trainer",
+  "version": "v0.1.0-beta.1",
+  "status": "initial-public-beta",
+  "prepared_date": "2026-12-06",
+  "source_upstream": "https://github.com/pret/pokeemerald-jp",
+  "source_upstream_revision": "6806c3e",
+  "base": {
+    "edition": "Japanese Emerald",
+    "game_code": "BPEJ",
+    "bytes": 16777216,
+    "sha1": "d7cf8f156ba9c455d164e1ea780a6bf1945465c2",
+    "sha256": "33f5610b9186b4add09fef68895deb00f552b997b3d133b5a961e5123506343c",
+    "crc32": "4881f3f8"
+  },
+  "output": {
+    "bytes": 33554432,
+    "sha1": "021d790c3a79742521e31def2f86f28aa6125c0e",
+    "sha256": "265c5c862a4fb9c7a7a93a743abd75ca1cf7784eb22714c262f1344705ed1aee",
+    "crc32": "bf709daa"
+  },
+  "patch": {
+    "format": "BPS",
+    "path": "docs/downloads/Emerald-Japanese-Trainer-v0.1.0-beta.1.bps",
+    "generator": "Floating IPS v198 (BPS delta)",
+    "bytes": 4056104,
+    "sha1": "c567e2adc6d2f9528c7b9023ae0e484ff0ad6785",
+    "sha256": "fac9b6f495554e7017ea23e5dae0c6d23e3ccd8df56426350235b511cea3bb4e",
+    "crc32": "2144df1c"
+  },
+  "verification": {
+    "recorded_suite_date_utc": "2026-11-26T18:26:30.277163+00:00",
+    "all_43_recorded_suites_passed": true,
+    "suite_names": [
+      "verify_mod.py",
+      "test_mod_runtime.py",
+      "test_species_name_font9.py",
+      "test_species_name_windows.py",
+      "test_proper_names.py",
+      "test_offline_progression.py",
+      "test_offline_courses.py",
+      "test_legendary_events.py",
+      "generate_study_dex.py",
+      "verify_study_annotations.py",
+      "test_study_local_coverage.py",
+      "test_study_contexts.py",
+      "test_study_overlay.py",
+      "test_study_vocabulary_tokens.py",
+      "test_study_vocabulary_page.py",
+      "test_study_grammar_compiler.py",
+      "test_study_grammar_page.py",
+      "test_study_battle.py",
+      "test_study_early_coverage.py",
+      "test_study_intro.py",
+      "test_study_phone.py",
+      "test_study_birch_phone.py",
+      "test_study_relearner.py",
+      "test_study_native_dialogue.py",
+      "test_study_apprentice.py",
+      "test_study_storyteller.py",
+      "test_study_berry_bindings.py",
+      "test_study_native_source.py",
+      "test_study_corpus.py",
+      "test_study_lexicon.py",
+      "test_study_expansion.py",
+      "test_study_frontier_bindings.py",
+      "test_study_intro_mgba.py",
+      "test_route101_save_mgba.py",
+      "test_battle_study_mgba.py",
+      "test_dex_study_mgba.py",
+      "test_guest_bases.py",
+      "test_town_maps.py",
+      "test_town_save_compat.py",
+      "test_town_merchants.py",
+      "test_town_mysteries.py",
+      "test_town_baseline.py",
+      "test_mgba_smoke.py"
+    ],
+    "flips_roundtrip_matches_output": true,
+    "emulator": "mGBA 0.10.5",
+    "delta_tested": false,
+    "full_playthrough": false,
+    "real_48_hour_wait_tested": false,
+    "physical_hardware_tested": false,
+    "browser_decoder_roundtrip_matches_output": true,
+    "browser_decoder_rejects_wrong_or_corrupted_input": true
+  },
+  "study_coverage": {
+    "reviewed_exact_contexts": 16478,
+    "authored_exact_contexts": 16478,
+    "individually_authored_contexts": 13574,
+    "authored_rule_expansion_contexts": 235,
+    "finite_binding_page_records": 5276,
+    "finite_binding_added_contexts": 2669,
+    "counts_by_context": {
+      "dialogue": 15998,
+      "dex": 386,
+      "move": 26,
+      "battle": 68
+    },
+    "reviewed_phrase_annotations": 16851,
+    "unique_vocabulary_spans": 10789,
+    "glyphs": 2566,
+    "dictionary_forms": 6983,
+    "dictionary_trie_nodes": 12346,
+    "vocabulary_page": {
+      "pages": 16478,
+      "sentences": 19173,
+      "unique_cards": 18434,
+      "contextually_reviewed_pages": 5710,
+      "contextually_reviewed_cards": 9131,
+      "context_filtered_candidate_pages": 1043,
+      "context_filtered_candidate_cards": 1160,
+      "card_occurrences_by_kind": {
+        "word": 38758,
+        "grammar": 40612,
+        "name": 12009,
+        "insert": 2160,
+        "candidate": 34350,
+        "unknown": 2551
+      },
+      "unavailable_occurrences_by_context": {
+        "dialogue": 2551
+      },
+      "compiled_dialogue_pages": 15998,
+      "dialogue_pages_without_unavailable_cards": 13840,
+      "max_sentence_body_bytes_with_insert_reserve": 1678
+    },
+    "grammar_page": {
+      "total_sentences": 19173,
+      "covered_sentences": 7059,
+      "covered_pages": 6912,
+      "covered_sentences_by_context": {
+        "dialogue": 6624,
+        "dex": 347,
+        "move": 26,
+        "battle": 62
+      },
+      "unique_notes": 3969,
+      "notes_by_source": {
+        "authored": 312,
+        "existing phrase": 3013,
+        "verified form": 4693
+      },
+      "max_sentence_body_bytes_with_insert_reserve": 1137
+    },
+    "source_less_native_phone_patterns": 94,
+    "trainer_speech_contexts_also_accepted_in_battle": 649,
+    "matching": "Completed exact visible pages; indexed static lookup, original-source/page disambiguation and up to four bounded dynamic fields. Ambiguity rejects translation.",
+    "fallback": "Longest visible lexicon candidates with explicit ambiguity and source credit; vocabulary is not counted as a sentence translation.",
+    "fixed_script_dialogue_target": 10677,
+    "fixed_script_dialogue_translated": 10677,
+    "all_fixed_dialogue_target": 12950,
+    "all_fixed_dialogue_translated": 12950,
+    "excluded_nonlinguistic_records": 4,
+    "dialogue_inventories": {
+      "script": {
+        "unique_contexts": 10677,
+        "translated_contexts": 10677
+      },
+      "phone": {
+        "unique_contexts": 368,
+        "translated_contexts": 368
+      },
+      "native": {
+        "unique_contexts": 1783,
+        "translated_contexts": 1783
+      },
+      "birch_phone": {
+        "unique_contexts": 29,
+        "translated_contexts": 29
+      },
+      "apprentice": {
+        "unique_contexts": 143,
+        "translated_contexts": 143
+      }
+    },
+    "limits": [
+      "Fixed script inventory is distinct from generated Easy Chat combinations, menus, Dex and move references.",
+      "Each authored translation has selected phrase notes, not a word-by-word annotation of every token.",
+      "Recent lines last until the native heap resets, including title/reload.",
+      "Unrecognized control/glyph decoding suppresses explanation; partial printing gives vocabulary only."
+    ]
+  },
+  "distribution": {
+    "game_roms_included": false,
+    "game_source_included": false,
+    "player_supplies_base": true
+  }
+}

@@ -1,0 +1,22 @@
+# Distribution repository: never add a game image or build checkout.
+*.gba
+*.gb
+*.gbc
+*.nds
+*.3ds
+*.cia
+*.sav
+*.srm
+*.ss*
+*.elf
+*.o
+*.a
+*.map
+baserom*
+build/
+node_modules/
+__pycache__/
+.env*
+.DS_Store
+Thumbs.db
+release-bundle/

@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study controls and coverage — Emerald Japanese Trainer</title><link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../style.css"><script src="../site.js" defer></script></head>
+<body><a class="skip" href="#main">Skip to content</a><main class="wrap doc-main" id="main"><nav class="doc-nav" aria-label="Guide navigation"><a href="../index.html">Home</a><a href="../index.html#guides">All guides</a><a href="../index.html#play">Get the patch</a></nav>
+<h1>Study controls and coverage</h1>
+<p>Japanese dialogue, Pokédex text and moves remain Japanese. Pokémon species
+names display in English, including existing unmodified default nicknames;
+custom nicknames are preserved. Hoenn towns, routes, many landmarks and major
+characters use their English localization in supported displays. The study
+overlay can still show their Japanese spellings for reference.</p>
+<p>Press <strong>R</strong> for help. It pauses the current screen before either main callback
+runs. <strong>B</strong> or <strong>R</strong> closes help; release the buttons to resume. <strong>Select+R</strong>
+passes the original R input through. Press the modifier and R together; the
+modifier is removed from the forwarded input so it does not also trigger a
+Select action. L retains its original function outside help, including the
+original L=A setting. These are normal GBA buttons available
+in Delta; no touchscreen, network, or additional button is required.</p>
+<table>
+<thead>
+<tr>
+<th>Inside help</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>Reveal or hide the English translation in Notes</td>
+</tr>
+<tr>
+<td>Left / Right</td>
+<td>Select a phrase in Notes or a sentence in Words and Grammar</td>
+</tr>
+<tr>
+<td>Up / Down</td>
+<td>Scroll the current explanation</td>
+</tr>
+<tr>
+<td>L</td>
+<td>Cycle the selected phrase's notes, spelling and readings, rōmaji, seen examples, and Gen III move effect when available</td>
+</tr>
+<tr>
+<td>Select</td>
+<td>Cycle current text and up to eight recent pages</td>
+</tr>
+<tr>
+<td>Start</td>
+<td>Cycle Notes, Words, and Grammar</td>
+</tr>
+<tr>
+<td>Select+Start</td>
+<td>Open dictionary credits. Press Start to return</td>
+</tr>
+<tr>
+<td>B / R</td>
+<td>Close without advancing dialogue or selecting a battle action</td>
+</tr>
+</tbody>
+</table>
+<p>The highlighted, underlined tab at the top identifies the current page. <strong>Words</strong> lists
+words and particles with English meanings and readings. <strong>Grammar</strong> explains
+forms in the same selected sentence, including what changes when endings attach
+to a verb. Use <strong>Left / Right</strong> to change sentences or <strong>Up / Down</strong> to scroll.
+A line wrap stays part of the same sentence. <strong>Select</strong> switches to recent text.</p>
+<p>Grammar cards show the Japanese expression, the construction, and an English
+breakdown. For example, the Pokémon Center offer breaks down <code>やすませて
+あげますか</code> into the causative, the offer to do something for another, and the
+polite question ending. Cards combine 312 exact authored notes with existing
+phrase notes and checked verb forms. They cover 7,059 of 19,173 indexed sentence
+blocks, including 6,624 dialogue, 347 Pokédex, 26 move, and 62 battle-message
+sentences. Partial and unmatched text keeps its Japanese visible and reports
+missing grammar coverage.</p>
+<p>The vocabulary review uses the Japanese sentence and its English meaning to
+resolve homophones, contractions, word boundaries, names, and particles. Hand
+reviewed glosses take precedence. A <code>~</code> marks a dictionary suggestion, including
+suggestions supported by the English context. The vocabulary list still shows
+“gloss unavailable” where a word could not be established reliably. Player names
+remain names even when their spelling matches an ordinary Japanese word.</p>
+<p>The review audit records each of the
+11,138 previously unavailable spans. It marks 8,596 as resolved. The new build
+has 2,551 unavailable occurrences in dialogue and zero in the compiled Pokédex,
+move and battle references. The release summary separates reviewed cards from
+dictionary suggestions. The vocabulary tables cover 19,173 sentence blocks
+with 9,131 reviewed cards across 5,710 exact pages.</p>
+<p>Recent text is <strong>session-only</strong>. It resets
+when the native game heap resets, including returning to the title or reloading.
+Emerald also rebuilds that heap when entering battle.
+The overlay does not change the save format. Reading time pauses the Trainer Hill score
+timer and game RNG; normal audio and the ordinary play-time clock continue.</p>
+<h2>What is contextual</h2>
+<ul>
+<li><strong>NPC dialogue:</strong> captures the native printer's actual expanded source,
+  consumed characters, active clear-page or scrolling boundary. Player names
+  and English species tokens are decoded from the displayed text. Finished
+  dialogue pages enter recent history.</li>
+<li><strong>Introduction and phone:</strong> Birch's new-game speech uses its native live
+  callback/task/window before the overworld exists. Scripted and menu phone
+  calls use the actual call's active window and exact scrolling frame; an
+  ended call cannot leave stale help active.</li>
+<li><strong>Pokédex:</strong> open an owned Pokémon’s information page and press <strong>R</strong>. Help
+  also opens on the newly caught Pokémon’s registration screen. It works as
+  soon as the new description has fully faded in, including while the cry is
+  playing. <strong>A</strong> shows English and <strong>Start</strong> switches study tabs. Seen-only
+  entries, stale pointers, other pages and closing states stay excluded.</li>
+<li><strong>Battle:</strong> press <strong>R</strong> during an offline battle for the current battle
+  message or the active “What will [Pokémon] do?” prompt. Open <strong>Fight</strong> and
+  highlight a move to study its Japanese name and normal description. <strong>Select</strong>
+  recalls recent battle text. <strong>B</strong> or <strong>R</strong> returns to the same input position.
+  Selected move help requires one unambiguous normal move controller. During
+  targeting or animation, available battle messages remain in recent text.
+  Live link battles continue without a local study pause.</li>
+</ul>
+<p>The selected move's description is an explicit reference opened by help; the
+ordinary battle menu does not already display that entire description. The
+linguistic meaning and the <strong>Gen III game effect</strong> have separate explanations.
+For example Thunderbolt uses its Gen III 95 power, rather than later values.</p>
+<h2>Coverage and limits</h2>
+<p>The exact compiled totals and context IDs are in
+data/study_coverage.json. The fixed native dialogue
+inventory contains 5,616 decoded script/trainer strings and 11,630 visible wait
+frames. Its <strong>10,677 distinct language contexts</strong> exclude four explicitly
+documented nonlinguistic records that remain in the decoder test corpus.
+Variable labels and adjacent name fields are normalized. A native-code audit
+adds fixed contact calls, Birch's assembled rating calls, TV programs, Tower
+partners, all fixed apprentice personalities, Pyramid hints, service NPCs and
+the Move Relearner. The combined evidence-backed target is <strong>12,950 distinct
+dialogue contexts</strong>. All are authored; the release test requires zero gaps.
+The manifest records
+remaining authoring work; the release test refuses an incomplete inventory.
+The completed build has <strong>16,478 compiled exact contexts and 16,851 selected
+phrase notes</strong>: 13,574 individually authored contexts, 235 explicitly authored
+rule expansions and 2,669 additional deduplicated Frontier bindings. This total
+also includes the reference slices described below; it is not a claim of
+16,478 independently reviewed conversations. The neutral dictionary adds
+6,983 lexical forms, counted separately from translations.
+All 27 introduction frames and the added local quest/counter text are also
+annotated. These are original agent-authored translations checked against
+local ROM text. No external machine-translation model or online translation
+service was used.</p>
+<p>Frontier eligibility lists have a separate finite binding proof: 20 source
+strings, all 1,024 caught-species subsets, and 5,276 concrete page records.
+Their English follows authored list/grammar rules; these are not thousands of
+independently authored translations. Coverage reports separate their
+deduplicated contribution from individually authored contexts.
+Ninety-nine Pyramid number/direction variants, 97 habitat clues, three original
+Berry-flower adverbs and 36 fixed Storyteller achievement clauses also use
+explicitly authored rules. These are reported separately from individually
+authored contexts. Fixed templates keep inserted player text, names and Japanese phrases
+as actually displayed. When a revealed translation contains such native text,
+the UI says “Inserted text kept as displayed.” It does not guess translations
+for generated Easy Chat phrases or arbitrary nicknames.</p>
+<p>Fixed script/trainer dialogue is distinct from generated Easy Chat combinations,
+dynamic interviews, arbitrary imported text and menu labels. The 34 deferred
+loadword and three buffer fragments found by extraction are recorded separately,
+not falsely treated as complete dialogue pages. Dex and move getters support
+all native records. Full English references cover <strong>386 Dex entries, 26 moves,
+68 battle contexts</strong>, plus translated trainer speeches. The native save prompts
+also have English help, including the player name on successful saves.</p>
+<p>Each reviewed context has a natural English translation plus original phrase
+notes: vocabulary, ordinary kanji spelling when useful, kana readings,
+dictionary forms, conjugations, particles, clause relationships, omitted
+subjects and register as applicable. Each page has selected phrase notes,
+rather than an explanation of every token. Kana in the game is never replaced.</p>
+<p>Ordinary dictionary lookup remains available alongside exact translations:
+move Right past the authored phrases to <strong>WORD</strong>. The local lexicon contains
+6,983 forms selected from JMdict. Use <strong>Select+Start</strong> for source and license
+credits.
+Source provenance is in study_lexicon.json and the
+license in STUDY_LEXICON_LICENSE.md.</p>
+<p>For a complete line with no English translation, <strong>A</strong> shows “Translation
+unavailable.” Dictionary lookup uses matches in the visible text. Static pages
+use indexed exact lookup;
+dynamic matching retains original source/page identity, accepts up to four
+bounded fields, checks repeated values agree and rejects ambiguous partitions.
+All 1,868 dynamic native source/page aliases retain provenance after prose
+deduplication. A proved finite binding with fewer remaining fields takes
+precedence over its own source's generic template; equally specific ambiguous
+matches still reject translation. Birch's assembled RAM calls use only the
+small audited phone-pattern family when a single source identity is unavailable.
+Name-only templates require source identity. Unknown control/glyph decoding
+suppresses explanations. An additional example comes
+only from a different line already captured in this session, never unseen ROM
+dialogue.</p>
+<p>Opening while a page is still typing gives vocabulary for the fragment and
+asks you to close help so it can finish. It does not complete the text or borrow
+a different full sentence's translation. A fragment in recent text retains its
+incomplete status.</p>
+<p>The UI uses a locally generated subset of the installed MS Gothic font for
+dictionary kanji. The original game graphics/font are unchanged. The atlas,
+reviewed annotations and game-character mapping compile into ROM; no online
+dictionary is queried while playing.</p>
+<h2>Verification limits</h2>
+<p>This guide describes the initial public beta. Targeted checks passed for the exact release image; a full playthrough, Delta/iPhone, and physical hardware remain unverified. See <a href="https://github.com/Victor-Unsullied/Emerald-Japanese-Trainer/blob/main/VERIFICATION.md">verification</a>. Rapid Pokédex scrolling may briefly blank the overlay while it redraws.</p>
+</main><footer class="wrap site-footer"><p>Emerald Japanese Trainer · Initial public beta · Patch-only distribution</p><div><a href="../credits.html">Credits & licensing</a><a href="../verification.html">Verification</a></div></footer></body></html>
