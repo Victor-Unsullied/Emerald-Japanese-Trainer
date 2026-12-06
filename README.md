@@ -8,7 +8,7 @@
 
 Learn Japanese while exploring Hoenn. This fan-made enhancement keeps the Japanese game text and adds contextual English help, vocabulary, grammar, and a solo path to all 386 species.
 
-**[Download v0.1.0-beta.1](https://github.com/Victor-Unsullied/Emerald-Japanese-Trainer/releases/tag/v0.1.0-beta.1)** · **[Study screenshots](#japanese-study-help)** · **[How to patch](#how-to-patch-your-japanese-emerald-rom)** · **[All features](FEATURES.md)**
+**[Download v0.1.0-beta.1](https://github.com/Victor-Unsullied/Emerald-Japanese-Trainer/releases/tag/v0.1.0-beta.1)** · **[Study screenshots](#japanese-study-help)** · **[Gameplay screenshots](#names-and-gameplay-screenshots)** · **[How to patch](#how-to-patch-your-japanese-emerald-rom)** · **[All features](FEATURES.md)**
 
 This repository distributes a **BPS patch**, player documentation, screenshots, and website/packaging tools. Supply your own clean Japanese Pokémon Emerald dump. Base ROMs, patched ROMs, the Pokémon disassembly, and extracted game assets are excluded. The development checkout remains separate.
 
@@ -22,6 +22,35 @@ Press **R** to open help for the Japanese text on screen, then **Start** to swit
 | Reveal a translation and explore selected phrases, readings, and meanings. | Study the selected sentence's vocabulary and particles, with readings and English glosses. | See how constructions and verb endings shape the sentence's meaning. |
 
 These images show actual study output from the release's rendered previews and mGBA verification scenes. Read the [study guide](guides/STUDY.md) for all controls, coverage, and known limits.
+
+### From NPC dialogue to study help
+
+Let the dialogue page finish typing, then press **R**. Help opens for that page. Press **A** to reveal its English translation; **B** closes help and returns to the same conversation without advancing it.
+
+| Read the NPC's dialogue | Open study help | Return to the conversation |
+| --- | --- | --- |
+| <img src="docs/assets/npc-dialogue.png" width="240" alt="Tooru introduces himself in Japanese and describes the missing Route 106 trail marker in Dewford"> | <img src="docs/assets/npc-study.png" width="240" alt="Notes opens for Tooru's exact dialogue, showing its English translation and the word for spelunker"> | <img src="docs/assets/npc-resume.png" width="240" alt="After closing study help, the original Japanese dialogue remains on the same page in Dewford"> |
+| Tooru's added Dewford mystery begins with a missing trail marker. | The overlay explains the text you just read, including vocabulary from the quest. | Close help when ready and continue the original interaction. |
+
+## Names and gameplay screenshots
+
+Your **player name and custom Pokémon nicknames stay as entered**. Default species names and supported place/major character names use their English localizations, while dialogue and moves remain Japanese.
+
+| Player name preserved | Custom nickname preserved | English species names |
+| --- | --- | --- |
+| <img src="docs/assets/names-player.png" width="240" alt="Native Trainer Card retaining the entered Japanese player name ユウキ"> | <img src="docs/assets/names-nickname.png" width="240" alt="Party screen retaining Pikachu's custom nickname ミツル beside a default-named BULBASAUR"> | <img src="docs/assets/names-battle.png" width="240" alt="Native battle displaying TORCHIC and ZIGZAGOON in English while the command prompt remains Japanese"> |
+| The entered name **ユウキ** is kept on the Trainer Card. | **ミツル** remains the Pokémon's chosen nickname; the other party member displays **BULBASAUR**. | **TORCHIC** and **ZIGZAGOON** appear in the original battle interface. |
+
+### More to do around Hoenn
+
+| Slateport specialty Ball counter | Master Ball special orders |
+| --- | --- |
+| <img src="docs/assets/gameplay-specialty-shop.png" width="320" alt="Added Slateport specialty counter selling Net, Dive, Nest, Repeat, Timer, Luxury, and Premier Balls through the native Japanese shop menu"> | <img src="docs/assets/gameplay-master-ball-order.png" width="320" alt="Added Slateport dealer saying a Master Ball order will take another 48 hours"> |
+| Recover the swapped shipment to open the added specialty stock. The native shop shows each Ball's price and description. | Pay **¥500,000** for an order, then wait **48 real cartridge-clock hours**. The dealer reports the remaining wait. |
+
+The Dewford mystery above and these counters are part of the [added town content](guides/TOWNS.md). The build also includes [solo collection paths](guides/SOLO.md), [legendary encounters](guides/LEGENDARIES.md), and [Secret Base guests](guides/GUESTS.md).
+
+These gameplay captures come from mGBA running isolated test scenes for the release build, using initialized test data rather than a personal save. They show actual game output; they do not represent a full playthrough or a tested 48-hour wait.
 
 ## How to patch your Japanese Emerald ROM
 
