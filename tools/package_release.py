@@ -16,7 +16,8 @@ def package():
     files = [ROOT / name for name in ('README.md', 'FEATURES.md', 'CREDITS.md', 'VERIFICATION.md', 'RELEASE_NOTES.md', 'release.json', 'SHA256SUMS.txt')]
     files.extend(sorted((ROOT / 'guides').glob('*.md')))
     files.extend(sorted((ROOT / 'licenses').glob('*.md')))
-    files.append(ROOT / 'docs/assets/box-art.jpg')
+    files.extend(ROOT / 'docs/assets' / name for name in
+                 ('box-art.jpg', 'study-notes.png', 'study-words.png', 'study-grammar.png'))
     with zipfile.ZipFile(output, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
         archive.write(patch, patch.name)
         for path in files:

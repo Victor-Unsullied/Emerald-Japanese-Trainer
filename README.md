@@ -8,9 +8,20 @@
 
 Learn Japanese while exploring Hoenn. This fan-made enhancement keeps the Japanese game text and adds contextual English help, vocabulary, grammar, and a solo path to all 386 species.
 
-**[Download v0.1.0-beta.1](https://github.com/Victor-Unsullied/Emerald-Japanese-Trainer/releases/tag/v0.1.0-beta.1)** · **[How to patch](#how-to-patch-your-japanese-emerald-rom)** · **[All features](FEATURES.md)**
+**[Download v0.1.0-beta.1](https://github.com/Victor-Unsullied/Emerald-Japanese-Trainer/releases/tag/v0.1.0-beta.1)** · **[Study screenshots](#japanese-study-help)** · **[How to patch](#how-to-patch-your-japanese-emerald-rom)** · **[All features](FEATURES.md)**
 
 This repository distributes a **BPS patch**, player documentation, screenshots, and website/packaging tools. Supply your own clean Japanese Pokémon Emerald dump. Base ROMs, patched ROMs, the Pokémon disassembly, and extracted game assets are excluded. The development checkout remains separate.
+
+## Japanese study help
+
+Press **R** to open help for the Japanese text on screen, then **Start** to switch between **Notes**, **Words**, and **Grammar**. Press **A** in Notes to reveal English, or **B** to return to the game.
+
+| Notes | Words | Grammar |
+| --- | --- | --- |
+| <img src="docs/assets/study-notes.png" width="240" alt="Notes tab showing Japanese Pokémon Center dialogue, its English translation, and a phrase explanation"> | <img src="docs/assets/study-words.png" width="240" alt="Words tab showing vocabulary, particles, and meanings from Birch's Japanese welcome"> | <img src="docs/assets/study-grammar.png" width="240" alt="Grammar tab explaining とびだしてきた as motion toward the speaker and past tense during a wild encounter"> |
+| Reveal a translation and explore selected phrases, readings, and meanings. | Study the selected sentence's vocabulary and particles, with readings and English glosses. | See how constructions and verb endings shape the sentence's meaning. |
+
+These images show actual study output from the release's rendered previews and mGBA verification scenes. Read the [study guide](guides/STUDY.md) for all controls, coverage, and known limits.
 
 ## How to patch your Japanese Emerald ROM
 
